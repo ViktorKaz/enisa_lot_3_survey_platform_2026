@@ -1,0 +1,64 @@
+\begin{textblock}{0}(-0.4,0)
+	\includegraphics[width=210mm]{design/images_chapters/pexels-tima-miroshnichenko-5717512.jpg}
+\end{textblock}
+\vfill\null
+\vspace{10cm}
+\begin{multicols}{2}
+	
+
+\chapter{Team CVs}
+\label{appendix:expert_cvs}
+
+	\vfill\null
+	\columnbreak 
+	
+
+\vfill\null
+\vspace{5em}
+{
+
+    \small
+    
+	\sffamily 
+	\begin{tabular}{@{}p{0.4\textwidth} p{0.2\textwidth}}
+		
+		Project Manager: & {} \\
+		{} & {} \\
+		Dr. Maria Kazakova \dotfill & \pageref{cv:maria}\\
+		{} & {} \\
+		Experts: & {} \\
+		{} & {} \\
+		Viktor Dimitrov \dotfill & \pageref{cv:viktor}\\
+        Charles Grandjean  \dotfill & \pageref{cv:charles}\\
+        Vulturar Radu  \dotfill & \pageref{cv:vulturar}\\
+        {} & {} \\
+	\end{tabular}
+}
+
+\end{multicols}
+
+\input{chapters/cv_maria_kazakova}
+\input{chapters/cv_viktor_dimitrov}
+
+\includepdf[
+  pages=1,
+  pagecommand={\thispagestyle{plain}\label{cv:charles}}
+]{CVs/charles_grandjean}
+
+\includepdf[
+  pages=2-,
+  pagecommand={}
+]{CVs/charles_grandjean}
+
+\includepdf[
+  pages=1,
+  pagecommand={\thispagestyle{plain}\label{cv:vulturar}}
+]{CVs/vulturar_radu}
+\includepdf[
+  pages=2-,
+  pagecommand={}
+]{CVs/vulturar_radu}
+
+\newpage
+
+

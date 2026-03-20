@@ -1,0 +1,192 @@
+
+%colors
+%\usepackage[table]{xcolor}
+\usepackage{pdfpages} 
+\usepackage[toc,page]{appendix}
+\usepackage{xurl} 
+\usepackage[hidelinks, breaklinks=true]{hyperref}
+\urlstyle{sf} %change to sf for sans serif family %rm for roman
+
+
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{booktabs}
+ 
+\usepackage{multicol}
+
+\usepackage{enumerate}
+
+\usepackage{makecell} % for new lines in tables
+\usepackage[UKenglish]{isodate}
+\cleanlookdateon% Remove ordinal day reference
+
+
+
+
+\usepackage[most]{tcolorbox}
+
+\usepackage{wrapfig}
+
+\usepackage[bottom]{footmisc}
+
+\usepackage{pdflscape}
+
+\usepackage{multirow}
+
+%------macros
+
+\newcommand{\textbox}[1]{
+	\begin{tcolorbox}[breakable, enhanced, colback=rasgrey,colframe=rasgold, outer arc=0mm]
+		#1
+	\end{tcolorbox}
+}
+
+\newcommand{\textboxwithtitle}[2]{
+	\begin{tcolorbox}[breakable, enhanced, width=\textwidth,colback=rasgrey,title={ {\sffamily \textbf{#1} }},colframe=rasgold, outer arc=0mm]    
+		#2
+		%\includegraphics[scale=0.5]{frogimage.png}
+	\end{tcolorbox}    
+}
+
+
+
+\newcommand{\textboxwithtitlecolumns}[2]{ 
+	\begin{tcolorbox}[breakable, enhanced, width=\columnwidth,colback=rasgrey, title={ {\sffamily \textbf{#1} } },colframe=rasgold, outer arc=0mm]    
+		
+		\begin{multicols}{2}
+			#2
+		\end{multicols}
+
+		%\includegraphics[scale=0.5]{frogimage.png}
+	\end{tcolorbox}    
+}
+
+
+
+\newcommand{\irf}[4]{ %\columnwidth can be changed to \textwidth
+	\begin{tcolorbox}[width=\columnwidth,colback=rasgrey,title={Internal Risk Factor},colframe=rasgold, outer arc=0mm]    
+		\begin{itemize}
+			\item[] \textbf{Risk:} #1
+			
+			\item[] \textbf{Probability:} #2
+			
+			\item[] \textbf{Impact:} #3
+			
+			\item[] \textbf{Measures:} #4
+		\end{itemize}
+	\end{tcolorbox}    
+}
+
+\newcommand{\erf}[4]{  %\columnwidth can be changed to \textwidth
+	\begin{tcolorbox}[width=\columnwidth,colback=rasgrey,title={External Risk Factor},colframe=rasblue, outer arc=0mm]    
+		\begin{itemize}
+			\item[] \textbf{Risk:} #1
+			
+			\item[] \textbf{Probability:} #2
+			
+			\item[] \textbf{Impact:} #3
+			
+			\item[] \textbf{Measures:} #4
+		\end{itemize}
+	\end{tcolorbox}    
+}
+
+\newcommand{\rasline}{
+	\begin{center}
+		\textcolor{rasblue}{\rule{\textwidth}{0.05cm}}
+	\end{center}
+}
+
+\newcommand{\tableheader}[1]{
+	\textcolor{white}{ \cellcolor{rasblue}#1}
+}
+
+\newcommand{\chapterpicture}[1]{
+	\noindent
+	\vspace*{\fill}
+	
+\begin{center}
+
+		\makebox[\textwidth] {
+			\includegraphics[width=\paperwidth]{#1} }
+
+\end{center}
+	\newpage
+	
+}
+
+\newcommand{\blancpage}{
+	\vspace*{\fill}
+	\begin{center}
+		\scshape{ This page is intentionally left blanc}
+	\end{center}
+	\vspace*{\fill}
+}
+
+
+% first argument is the positioning. Same positioning as for figure environment
+% second argument is the text.
+\newcommand{\doublecoltitle}[2]{
+\begin{figure*}[#1]
+	\Huge \sffamilylight \textcolor{rasgold}{#2}
+\end{figure*}
+}
+
+
+%%%captions
+
+\newcommand{\rascaption}[1]{
+\caption{\sffamily #1 }
+}
+
+\newcommand{\rasfigtext}[1]{
+	\small{\sffamily #1 }
+}
+%appendix color
+
+\renewcommand\appendixpagename{ \color{rasblue}{\sffamily \textbf{Appendices}}}
+
+%--------macros
+\usepackage{cleveref}
+\setcounter{tocdepth}{0}
+
+\usepackage{geometry}
+
+
+
+\geometry{a4paper, margin=2cm}
+
+%\usepackage{fancyhdr}
+%\pagestyle{fancy}
+%\fancyhead{}
+%\rhead{\includegraphics[width=1cm]{logos/ras_logo.png}}
+%\lhead{\includegraphics[width=1cm]{logos/bas.jpg}}
+
+%\usepackage{fancyhdr}
+%
+%\fancyhf{}
+%\fancyhead[LO]{\thechapter}
+%\fancyhead[RE]{\chaptername}
+%
+%\pagestyle{fancy}
+
+
+
+%Chapters
+
+
+
+
+%\titleformat{\chapter}[display]
+%{\Large\bfseries}{\thechapter\hsp\textcolor{rasblue}{|}\hsp}{0pt}{\Large\bfseries}
+
+%\titleformat{\section}
+%{\color{rasgold}\normalfont\Large\bfseries}
+%{\color{rasgold}\thesection}{1em}{}
+
+%time charts
+\usepackage{rotating}
+\usepackage{pgfgantt}
+
+
+

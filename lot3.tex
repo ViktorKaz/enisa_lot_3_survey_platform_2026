@@ -1,0 +1,1045 @@
+
+\documentclass[business, fancycaptions]{cfg/rasinstitute}
+\input{cfg/environment.tex}
+\usepackage{cfg/rascv}
+
+
+
+
+\usepackage{amsmath}
+\usepackage[absolute]{textpos}
+
+\usepackage{float}
+\usepackage{dblfloatfix} % fix for bottom-placement of figure
+
+\usepackage{multirow}
+\usepackage{colortbl}
+\usepackage{afterpage}
+\usepackage{csvsimple}
+\usepackage{amssymb}
+\usepackage{pgfgantt}
+\usepackage{tabularray}
+\usepackage{microtype} % Essential for clean justification in narrow columns
+
+\usepackage{ltablex}
+\keepXColumns
+\setlength{\LTpre}{0pt}
+\setlength{\LTpost}{0pt}
+
+% \newcommand{\codeinline}[1]{\colorbox{gray!15}{\texttt{\detokenize{#1}}}}
+\newcommand{\codeinline}[1]{\colorbox{rasgold!35}{\texttt{\detokenize{#1}}}}
+
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage[framemethod=default]{mdframed}
+% Custom command for a "flush" inline box
+\mdfdefinestyle{codebox}{
+    hidealllines=true,
+    backgroundcolor=rasgold!35,
+    innerleftmargin=3pt,
+    innerrightmargin=3pt,
+    innertopmargin=2pt,
+    innerbottommargin=2pt,
+    skipabove=5pt,
+    skipbelow=5pt
+}
+
+\newcommand{\multirowtitle}[1]{\textcolor{rasgold}{\sffamily \textbf{#1}}}
+
+%\titlespacing*{\chapter}{0pt}{400pt}{40pt}
+\usepackage{mdframed}
+\begin{document}
+	\alternativesans
+	\fontsize{12pt}{14pt}\selectfont
+	\include{chapters/title_page}
+	\include{chapters/credits}
+	
+	
+	
+	
+	\newpage
+	{\alternativesans
+		\tableofcontents}
+	\newpage
+	
+		
+    %%%%%%%%%%%%% letter %%%%%%%
+	
+	% \include{chapters/letter}
+	
+	
+	%%%%%%%%%%%%% company presentation %%%%%%%
+	% \include{chapters/company_presentation}
+	
+	
+	
+	
+	% {\Huge \chapterfont \textcolor{rasblue}{Research, Analysis and Strategy Institute}}
+	% \vspace{2em}
+	
+	
+	% \textbf{Research, Analysis and Strategy Institute} is a leading research-based consultancy represented in \textbf{Paris}, \textbf{Sofia and London}\textbf{}. We offer research services, monitoring, evaluations and impact assessments  to the European Commission, the European Parliament, the European Committee of the Regions, the European Economic and Social Committee and national Governments.
+	
+	% We apply \textbf{the PM2 Project Management} methodology for the entire lifecycle of all our projects.
+	
+	% We have long-term Framework contracts with clients such as \textbf{the European Committee of the Regions}. 
+	
+	% \textbf{Recent reports by Research Analysis and Strategy Institute }
+	
+	
+	% \begin{itemize}
+		
+	% 	\item ``Proposal for a feasibility study for the creation of a public EU rating agency for environmental and social sustainability and human rights in the business context'', 2024 - ongoing
+	% 	\item "The Role and Growing Influence of National Economic and Social Councils", EESC, 2024
+	% 	\item "Facilitation tools for joint venture between environmental SMEs wanting to go international in nonEU countries", 2024, COSME
+	% 	\item Mapping cultural projects, initiatives and partnerships in external relations of the EU, Member States, local authorities, institutions and CSOs at the European and national levels, EESC 2024.
+	% 	\item COMPARATIVE LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES IN THE EU, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Austria, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Belgium, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Bulgaria, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Croatia, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Cyprus, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Czech Republic, DG GROW,
+	% 	\item 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Denmark, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Estonia, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Finland, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report France, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Germany, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Greece, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Hungary, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Ireland, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Italy, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Latvia, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Lithuania, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Luxembourg, DG GROW,
+	% 	\item 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Malta, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Netherlands, DG GROW,
+	% 	\item 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Poland, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Portugal, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Romania, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Slovakia, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Slovenia, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Spain, DG GROW, 2022.
+	% 	\item LEGAL ANALYSIS OF ASSOCIATIONS LAWS AND REGIMES. Country Report Sweden, DG GROW, 2022.
+		
+	% \end{itemize}
+	
+	
+	
+	% \newpage
+	% %%%%%%%%%%%%% letter %%%%%%%
+	
+	% \include{chapters/letter}
+	% \vspace{10pt}
+	
+	% \begin{flushright}
+	% 	Research, Analysis and Strategy Institute 
+		
+	% 	60 rue François $1^\text{{er}}$ 
+		
+	% 	Paris 75008, France
+	% \end{flushright}
+	
+	
+	% \vspace{10pt}
+	% \noindent{
+	% 	To: DG GROW – Compliance and Responsible Business Conduct\\
+	% 	G.1 – Responsible Business Conduct\\
+	% }
+	
+	% \vspace{10pt} 
+	
+	% \textbf{Subject: Tender Submission – EC-GROW/2025/MVP/0048: Corporate Sustainability and Responsibility Study}
+	
+	% \vspace{10pt} 
+	
+	
+	
+	% Dear Members of the Selection Committee,
+	
+	% \vspace{10pt} 
+	
+	
+	% \textcolor{red}{TODOOOOOOOO !!!!!!!!!!}
+	
+	
+	% With great enthusiasm, we at the Research, Analysis and Strategy Institute submit our proposal for the Corporate Sustainability and Responsibility Study on Impact-driven businesses in the EU. Our institute brings a rich portfolio of relevant projects, demonstrating our deep expertise and alignment with the Commission’s objectives.
+	
+	% Foremost among these is our ongoing feasibility study (2024–2025) for the creation of a public EU rating agency focused on environmental and social sustainability and human rights, commissioned by the European Economic and Social Committee. We have delivered an in-depth analysis of institutional design, accreditation models, legal frameworks, stakeholder integration, data monitoring, and operational sustainability to support robust ESG rating and due-diligence alignment. Complementing this, in 2022 we completed a comparative legal analysis of association laws and regimes across all 27 EU Member States for DG GROW. That project involved exhaustive typology mapping, governance structure benchmarking, legal constraints assessment, and identification of public-benefit regimes—clearly reflecting our capacity in cross-EU legal research.
+	
+	% Beyond these, we have led several strategic engagements, including legal mapping of merger regimes for associations and related multidisciplinary analytical work. Together, this body of experience demonstrates that we bring not only two, but multiple strengths in methodological rigor, legal acumen, and stakeholder-driven policy evaluation.
+	
+	% We propose to deploy this proven expertise to deliver on EC‑GROW/2025/MVP/0048’s requirements. Drawing on our rating-agency feasibility framework, we will develop a robust operational definition of impact-driven businesses (IBMs), complete with accreditation criteria and impact metrics. Our legal-mapping methodology will seamlessly transition into EU-wide desk research, including country fiches, typology development, and analysis of barriers. Leveraging our multilingual survey and interview protocols, we will deliver tailored stakeholder engagement across Member States. Finally, building on our policy evaluation techniques, we will generate feasible and scalable EU-level policy options, complemented by interactive stakeholder workshops.
+	
+	% Our proven capacity to integrate legal, institutional, and stakeholder dimensions positions us uniquely to deliver this study with the high quality, credibility, and impact it requires. We look forward to the opportunity to discuss our proposal further and demonstrate how our extensive track record and multi-project foundation align perfectly with the objectives of EC-GROW/2025/MVP/0048.
+	
+	% Thank you for your consideration.
+	
+	% \vspace{5mm} 
+	% \begin{flushleft}
+	% 	With Best Wishes, \\
+	% 	\includegraphics[scale=0.5]{design/maria_signature.png}
+	% 	\vspace{10mm} 
+	% 	%Maria Mateeva-Kazakova on behalf of
+		
+	% 	Research, Analysis and Strategy Institute
+	% \end{flushleft}
+	
+	% \newpage
+	
+	%%%%%%%%%%%%% conceptual approach %%%%%%%
+	
+	
+	% \chapter{Presentation of the consortium}
+	% Consortium Cyber Defence brings together two leading organizations with complementary expertise in cybersecurity, research, and strategic innovation — Cyber Threat Defence Ltd. and the Research, Analysis and Strategy Institute (RAS Institute).
+	
+	
+	% \section*{Cyber Threat Defence Ltd.}
+	
+	% Cyber Threat Defence is a specialized cybersecurity company with proven expertise in advanced cyber defence, threat intelligence, and digital risk management. The company delivers high-quality, tailored cybersecurity solutions to both public and private sector clients. With extensive experience in managing complex security environments, Cyber Threat Defence ensures the highest standards of technical proficiency, confidentiality, and compliance with EU cybersecurity frameworks.
+	
+	% \section*{Research, Analysis and Strategy Institute (RAS Institute)}
+	
+	% The RAS Institute focuses on interdisciplinary research, data-driven analysis, and strategic consulting in areas related to digital transformation, security governance, and innovation management. The Institute currently operates as part of the Virtual Innovation Consortium, a €7 million initiative co-funded by the DIGITAL EUROPE Programme, which supports the development of cutting-edge digital capacities and collaboration across Europe. This engagement underscores RAS Institute’s strong track record in EU-funded innovation projects and its ability to coordinate large-scale, multi-stakeholder initiatives.
+	
+	% \section*{Synergy and Capabilities}
+	
+	% Together, the members of Consortium Cyber  Defence combine deep technical expertise, analytical excellence, and strategic vision to provide comprehensive cybersecurity research and operational support. This collaboration ensures an optimal balance between practical defence capabilities and high-level analytical insight, aligning closely with ENISA’s mission to strengthen the EU’s cyber resilience.
+	
+
+	
+	% \section*{Commitment to ENISA}
+	
+	% Consortium Cyber Defence is fully committed to supporting ENISA’s objectives by delivering resilient cybersecurity solutions that enhance Europe’s digital security ecosystem.
+
+\chapter{Overview of the Tool and Supporting Services}
+
+    
+\section{Technical Architecture: The Survey Stack}
+
+The proposed solution is built on three open source solutions: Lime Survey, Metabase and PostgreSQL. This will ensure a decoupled architecture, separating data collection, data storage, and data visualization. This modularity ensures that each component can be optimized for its specific role while maintaining a unified, high-performance ecosystem.
+
+The project will be deployed using a containerized architecture based on Docker and Docker Compose, hosted on a dedicated Linux Virtual Machine. This approach ensures environment parity, rapid scalability, and isolated service management. To maintain a rigorous security posture, the CT Defense Consortium will provide comprehensive administration of the VM, encompassing both proactive ongoing maintenance, backups and systematic vulnerability patching.
+
+\subsection{LimeSurvey: The Data Collection Engine}
+LimeSurvey serves as the primary interface for respondents (entities and authorities). It is a research-grade tool capable of handling the complex logic required for the NIS360 approach.
+
+\begin{itemize}[leftmargin=*, label=\textbullet]
+    \item \textbf{Engagement Tools:} Supports advanced question types (drag-and-drop, sliders, ranking) and complex skip logic to reduce survey fatigue.
+    \item \textbf{Collaboration:} Features a native ``Token'' system and ``Save \& Continue'' functionality, allowing multiple users from the same organization to collaborate on a single submission.
+    \item \textbf{Persistence:} Enables the pre-filling of responses for repeat participants by leveraging its integrated participant management database.
+\end{itemize}
+
+\subsection{PostgreSQL: The Secure Data Warehouse}
+All survey data, participant accounts, and metadata are stored in \textbf{PostgreSQL}, a world-class relational database known for its extreme reliability and security.
+
+\begin{itemize}[leftmargin=*, label=\textbullet]
+    \item \textbf{Data Integrity:} Enforces strict validation rules and prevents data duplication, ensuring that only high-quality, sanitized datasets are used for analysis.
+    \item \textbf{Ownership \& Portability:} Unlike SaaS platforms, the raw data resides in a standard SQL format. This guarantees \textbf{no vendor lock-in}—ENISA can export or migrate the entire database at any time without proprietary friction.
+    \item \textbf{Scalability:} Effortlessly manages the high concurrency expected from 2,000+ participants.
+\end{itemize}
+
+\subsection{Metabase: The Intelligence \& Benchmarking Layer}
+Metabase acts as the analytical ``brain'' of the stack, connecting directly to the PostgreSQL database to provide real-time insights without affecting the live survey's performance.
+
+\begin{itemize}[leftmargin=*, label=\textbullet]
+    \item \textbf{Automated Benchmarking:} Dynamically calculates peer averages and longitudinal trends. It generates the immediate visual feedback required for entities to see their maturity level compared to the sector.
+    \item \textbf{Administrative Dashboards:} Provides ENISA with a unified ``command center'' to monitor completion rates, distinguish between new and repeat respondents, and manage access rights through an intuitive, no-code interface.
+    \item \textbf{Security \& Privacy:} Dashboards are designed to show aggregated data for benchmarking, ensuring that individual entity responses remain confidential and anonymous to other participants.
+\end{itemize}
+
+\section{The Strategic Benefit: Sovereignty and Security}
+By hosting this stack in a dedicated environment (such as Azure), ENISA maintains Total Data Sovereignty. The Agency is not a ``tenant'' on a third-party platform; it is the sole owner of the infrastructure. This architecture ensures that sensitive cybersecurity maturity data is never co-mingled with other organizations' data, providing a level of security and auditability that proprietary ``Black Box'' solutions cannot match.
+
+\section{Comparative Analysis: Open Source Ecosystem vs. Proprietary SaaS}
+
+Proprietary platforms such as Qualtrics, Typeform, or SurveyMonkey represent a significant risk to Data Sovereignty and long-term institutional agility. Under a closed-source model, ENISA effectively cedes control over the physical and geographical residency of its data to a third-party provider, whose internal security protocols and data-handling sub-processors remain opaque. Furthermore, these platforms are designed to enforce vendor lock-in; data is stored in proprietary, non-standardized formats that lack straightforward portability. Transitioning away from such services often involves high ``egress'' costs or complex manual reconstructions of the survey logic and historical datasets.
+
+In contrast, our proposed architecture -- utilizing LimeSurvey, PostgreSQL, and Metabase -- eliminates these vulnerabilities. By hosting on a dedicated, Agency-controlled environment, there is no ambiguity regarding where the data resides or who has access. This setup provides absolute geographic control, ensuring that sensitive cybersecurity data remains within specified EU jurisdictions to meet the highest regulatory standards, rather than being routed through a SaaS provider's global data center network. Because the data is stored in a standard, open-schema PostgreSQL database, portability is guaranteed; the Agency can migrate, audit, or export the entire raw dataset at any time without proprietary friction or reliance on a vendor's API limitations. This approach transforms the survey from a transient subscription service into a permanent, portable, and fully transparent digital asset.
+
+Furthermore, while proprietary SaaS providers claim GDPR compliance through legal instruments such as Standard Contractual Clauses (SCCs), they often remain subject to non-EU jurisdictions—such as the U.S. CLOUD Act -- which can compel access to data regardless of where servers are physically located. Our proposed architecture moves beyond these ``paper-based'' protections by establishing \textbf{Technical Sovereignty}. By deploying a self-hosted stack within a dedicated, Agency-controlled environment, ENISA ensures that the data controller and the data processor exist within the same legal and geographic boundary. This eliminates the risks associated with third-party sub-processors and ``data-in-transit'' vulnerabilities common in multi-tenant cloud platforms. Furthermore, because the Agency maintains direct access to the PostgreSQL backend, it can execute GDPR ``Right to Erasure'' and ``Data Portability'' requests with absolute precision, performing row-level deletions or full-schema exports without relying on a vendor’s limited administrative interface.
+
+
+
+\section{How the proposed survey stack meets ENISA's specific requirements}
+
+\subsection{Participants access the survey through a single entry point (e.g., one link) and are then routed to the appropriate questionnaire based on their selected profile, clearly displaying the available profile options: entity or authority.}
+
+The survey will be structured using LimeSurvey’s hierarchical framework of Question Groups, Questions, and Sub-Questions, driven by the robust ExpressionScript engine. This engine allows for sophisticated, real-time ``branching'' without requiring multiple separate survey links.
+
+Our proposed architecture consists of three distinct functional groups:
+
+The Classifier Group (Entry Point): This initial group contains a single mandatory List (Radio) or Dropdown question. It serves as the survey’s ``logic gate,'' requiring participants to self-identify as either an Entity or an Authority.
+
+The Entity-Specific Questionnaire: This group is governed by a Group-Level Relevance Equation 
+(e.g., \codeinline{{Q00.NAOK == "AO01"}}). 
+
+It remains entirely hidden unless the ``Entity'' profile is selected, ensuring participants are not fatigued by irrelevant content.
+
+The Authority-Specific Questionnaire: Similarly, this group utilizes a mirroring relevance condition (e.g., \codeinline{{Q00.NAOK == "AO02"}}). See \Cref{fig:survey_logic} for a screenshot of the admin panel of LimeSurvey where this logic can be created.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.8\textwidth]{design/images_content/survey_logic.jpg}
+    \caption{Survey Routing Logic: Branching for Entity and Authority Profiles.}
+    \label{fig:survey_logic}
+\end{figure}
+
+\subsection{Track completion progress within the survey.}
+
+In LimeSurvey, participants can track their journey through a visual Progress Bar that can be enabled globally or at the survey level within the ``Presentation'' settings. This bar dynamically updates as the user moves between question groups, providing a real-time percentage of completion based on the total number of questions. For more complex surveys using advanced logic, the progress bar automatically recalculates to reflect only the questions relevant to the participant's specific profile (e.g., Entity or Authority), ensuring they have an accurate sense of remaining effort.
+
+\subsection{Save progress during the survey and resume later without losing completed answers}
+
+We prpose to implement this survey using Token-Based Access. Because each token is unique to the user's session, participants can close their browser and return to their exact position in the survey without needing to manually save their progress. LimeSurvey automatically remembers the participant's progress and resumes the session immediately upon re-clicking their personalized invitation link.
+
+
+\subsection{Support a wide range of question types, including multiple-choice, open-text, matrix/rating scales, drag-and-drop, sorting/ranking, and draggable sliders that allow participants to indicate progress or scoring visually and intuitively}
+
+To accommodate diverse data collection requirements, the survey will leverage LimeSurvey’s extensive library of interactive question types, ranging from standard multiple-choice and open-text fields to sophisticated matrix and rating scales. For a more engaging user experience, we will implement dynamic elements such as drag-and-drop sorting for priority ranking and intuitive, draggable sliders for visual scoring. Please see \Cref{fig:rating_question} and \Cref{fig:slider_question} for examples of some of the less standard questions supported by Lime Survey.
+
+\begin{figure}[htbp]
+    \centering
+    % Start First Minipage
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{design/images_content/question_types_1.jpg}
+        \caption{Example of a ranting drag and drop question and a matrix choice question}
+        \label{fig:rating_question}
+    \end{minipage}% <--- Critical: prevents a line break
+    \hfill
+    % Start Second Minipage
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{design/images_content/question_types_2.jpg}
+        \caption{Example of a slider rating scale question}
+        \label{fig:slider_question}
+    \end{minipage}
+\end{figure}
+
+
+\subsection{Intuitive and efficient solution that facilitates answering a question asking participants to assess the status of 10 different entity types in the scale from 1 to 10}
+
+One possible solution is a slider rating question type as shown in \Cref{fig:slider_question}.
+
+
+\subsection{How the survey implements advanced logic features, including skip logic, branching, piping, and validation rules, illustrated with a separate example.}
+
+In LimeSurvey, advanced logic is driven by the ExpressionScript engine, which allows the survey to adapt dynamically to user input. Unlike basic tools that rely on ``if/then'' menus, LimeSurvey uses mathematical and logical equations to control every aspect of the participant's journey.
+
+\subsubsection{Skip Logic and Branching}
+
+\textbf{Skip logic:} Rather than ``jumping'' to a specific question, LimeSurvey uses Relevance Equations. Every question or group of questions has a ``Relevance'' field. If the equation evaluates to true, the question appears; if false, it is skipped.
+
+\textbf{Branching:} By applying a relevance equation to an entire Question Group, users can be routed through completely different sets of questionnaires based on their profile.
+
+\subsubsection{Piping}
+
+Piping allows to inject a participant's previous answer into the text of subsequent questions.
+
+\textbf{Implementation}: Wrap the question code in curly braces \codeinline{{}}. For example, if Q1 asks for a name, typing \codeinline{{Q1}} in a later question will display that name to the user.
+
+\subsubsection{Validation Rules}
+
+In LimeSurvey supports two  main validation techniques:
+
+
+
+\begin{itemize}
+    \item \textbf{Regular Expressions:} Under ``Input settings,'' a user can use Regular Expressions (RegExp) or simple logic. For example, to ensure a numerical answer of exactly 5 digits would use the equation \codeinline{^[0-9]{5}$}.
+    \item \textbf{Question validation equation:} In LimeSurvey, validation isn't limited to static rules (like ``must be a number''); it also supports Condition-Based Validation, where the acceptable range for a response is determined by data provided earlier in the survey. This ensures internal consistency and prevents contradictory data entry. For example the following types of conditions are easily supported:
+    
+    \codeinline{QNumServersPatched <= QNumServersManaged}.
+    \item \textbf{Advanced Input Limits}: For numerical or multi-option questions, we can set ``hard'' boundaries without writing code: 
+
+    \begin{itemize}
+        \item Min/Max Sum: Perfect for ``Constant Sum'' questions (e.g., ``Allocate 100 points between these three features''). If the total isn't exactly 100, the survey shows an error.
+
+        \item Min/Max Answers: Useful for ``Check all that apply'' questions where we want at least two, but no more than five, selections.
+
+        \item Value Ranges: Setting a slider or numerical input to only accept values between 1 and 10.
+    \end{itemize}
+
+\end{itemize}
+
+\subsubsection{Illustrated Example: Healthcare Cybersecurity Maturity (NIS360)}
+
+In this scenario, a Healthcare Provider (e.g., a university hospital) uses the survey to assess its maturity against the NIS360 framework. The survey logic is tailored to handle the sensitivity of health data and the criticality of medical IoT (IoMT) devices.
+
+\begin{itemize}
+\item \textbf{Branching (Criticality Mapping)}:
+The survey initially identifies the entity type. If the respondent selects Tertiary Care Hospital'' or Regional Blood Bank,'' a specific Question Group regarding \textbf{High Availability for Life-Critical Systems} is triggered using the relevance equation:
+
+\codeinline{EntityKind == "Hospital" or EntityKind == "BloodBank"}. 
+
+General outpatient clinics would skip these sections, ensuring the survey remains relevant to the respondent's specific impact on patient safety.
+
+\item \textbf{Skip Logic (Medical Device Security)}:
+A question asks, \textit{``Does your facility utilize network-connected medical devices (IoMT) for patient monitoring?''} If the user selects ``No,'' the subsequent technical section regarding ``VLAN Isolation for Clinical Networks'' and ``Legacy Patch Management for Imaging Systems'' is automatically hidden to reduce survey fatigue.
+
+\item \textbf{Piping (Clinical Context)}:
+To improve engagement, the survey pipes the specific department into risk assessment questions. If the user identified ``Radiology'' as a high-risk area earlier, a later question reads: \textit{``How does your organization ensure the integrity of PACS (Picture Archiving and Communication Systems) specifically within the Radiology department?''}
+
+\item \textbf{Validation Example: Healthcare-Specific Data}
+
+\textbf{Regular Expression Validation (HL7/OID Standards):}
+To ensure data interoperability and accuracy in reporting, we can implement Regex validation for standardized identifiers. For example, if a hospital needs to provide its unique ISO Object Identifier (OID) or a specific medical device ID, we use Regex to prevent typos.
+
+Example Regex for a standardized clinical software versioning string:
+\begin{mdframed}[style=codebox]
+\begin{lstlisting}[breaklines=true, basicstyle=\ttfamily\small]
+regexMatch("/^MED-REV-[0-9]{2}\.[0-9]{1,2}\.[0-9]{1}$/", self)
+\end{lstlisting}
+\end{mdframed}
+
+See \Cref{fig:validation_regexp} for an example of how such Regular Expressions are configured in LimeSurvey to ensure high-quality technical data collection.
+
+\item \textbf{Question Validation Equation (Data Sensitivity):}
+Imagine assessing the protection of Electronic Health Records (EHR).
+Question A: ``How many total staff members have authorized access to the EHR system?'' (Code: \texttt{TotalStaff})
+Question B: ``How many of these staff members have completed mandatory Cyber-Hygiene training in the last 6 months?'' (Code: \texttt{TrainedStaff})
+
+\textbf{The Validation Rule:} To ensure logical consistency in maturity reporting, we apply this equation to Question B: $\text{self} \le \text{TotalStaff}$. If a respondent enters a number higher than the total staff, LimeSurvey triggers an immediate error message: \textit{``Trained personnel cannot exceed total staff with access.''} See \Cref{fig:validation_question_logic} for the configuration interface.
+\end{itemize}
+
+% \subsubsection{Illustrated Example: National Cybersecurity Maturity Assessment}
+
+% In this scenario, a Member State entity uses the survey to report their compliance with cybersecurity baseline requirements. The logic ensures that a technical specialist and a high-level policymaker see different levels of detail while maintaining data consistency.
+
+% \begin{itemize}
+%     \item \textbf{Branching}:
+%     For example, assume the survey starts by asking the entity’s sector and size. If the entity is identified as ``Energy'' or ``Banking,'' a Question Group containing ``Essential Entity'' (EE) requirements is triggered using the relevance equation 
+    
+%     \codeinline{Sector == "Energy" or Sector == "Banking"}. All other sectors skip these stringent questions.
+
+%     \item \textbf{Skip Logic (Incident Detail)}:
+%     A question asks, \textit{``Have you experienced a significant cyber incident in the last 12 months?''} If the user selects ``No,'' the next five questions regarding ``Root Cause Analysis'' and ``Mitigation Time'' are automatically hidden.
+
+%     \item \textbf{Piping (Contextual Awareness)}:
+%     To ensure clarity, the survey pipes the name of the specific sector into technical questions. If the user selected ``Water Supply'' earlier, a later question will read: \textit{``How does your organization ensure the integrity of industrial control systems specifically within the Water Supply infrastructure?''}
+
+%     \item \textbf{Validation Example}
+
+%     \textbf{Regular Expression Validation:}
+    
+%     Assuming the survey has a field in which respondents can report vulnerabilities, to ensure that the reported vulnerability follows the CVSS v3.1 standard, we can implement a Regular Expression (Regex) validation. This prevents participants from entering typos or legacy v2.0 strings. The below example shows how powerful this can be and how quite complex validation rules can be supported with relative ease.
+
+%     Example Regex validation string:
+
+%     \begin{mdframed}[style=codebox]
+%     \begin{lstlisting}[breaklines=true, basicstyle=\ttfamily\small]
+%     regexMatch("/^CVSS:3\.1\/AV:[NALP]\/AC:[LH]\/PR:[NLH]\/UI:[NR]\/S:[UC]\/C:[NLH]\/I:[NLH]\/A:[NLH]$/", self)
+%     \end{lstlisting}
+%     \end{mdframed}
+
+%     See \Cref{fig:validation_regexp} for example of how Reglular expressions can be configured in LimeSurvey.
+    
+%     \textbf{Question Validation Equation}
+
+%     Imagine a survey assessing a network's security posture.Question A: ``How many total servers are in your primary data center?'' (Code: TotalServers)Question B: ``How many of these servers have been patched in the last 30 days?'' (Code: PatchedServers)The Validation Rule:To prevent a user from accidentally claiming they patched more servers than they actually own, we apply this equation to Question B: $\text{self} \le \text{TotalServers}$ See \Cref{fig:validation_question_logic} for an example how such rules can be created in LimeSurvey.
+
+    
+%     % \item Validation Rules (Technical Accuracy):
+%     % To prevent data entry errors in technical fields, a validation rule is applied to the "Primary IP Range" or "ASN" field. For example, to ensure an ASN is entered as a 1-to-6 digit number, the rule \codeinline{regexMatch("/^[0-9]{1,6}\$/", self)} is used, preventing the submission of invalid text strings.
+% \end{itemize}
+
+\begin{figure}[htbp]
+    \centering
+    % Start First Minipage
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{design/images_content/validation_regexp.jpg}
+        \caption{RegExp Validation Field in LimeSurvey}
+        \label{fig:validation_regexp}
+    \end{minipage}% <--- Critical: prevents a line break
+    \hfill
+    % Start Second Minipage
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{design/images_content/validation_question_logic.jpg}
+        \caption{Question Validation Equation Field in LimeSurvey}
+        \label{fig:validation_question_logic}
+    \end{minipage}
+\end{figure}
+
+\section{Benchmarking Visualizations}
+
+Upon completing the assessment, respondents are presented with a dynamic, personalized results dashboard embedded directly within the LimeSurvey ``End Message.'' This integration is achieved using an HTML iFrame that acts as a secure window to a Metabase instance, allowing for real-time data visualization without requiring the user to navigate away from the survey. Technically, the integration relies on passing the unique respondent identifier, \codeinline{{SAVEDID}}, as a Query String parameter within the iFrame’s source URL (e.g., \codeinline{?SAVEDID={SAVEDID}}). On the backend, Metabase receives this ID and injects it into a pre-configured PostgreSQL CTE (Common Table Expression). This allows the first chart to perform a ``live'' comparison of the respondent's specific entries against static maturity benchmarks, while the second chart simultaneously executes an aggregate AVG function across the entire dataset to provide a peer-group benchmark. Please see an example of how this would look in \Cref{fig:benchmarking_visualisatio_example}. Note that this is just one of the available options. Participants can also receive a report by email in pdf format or can be redirected to a dedicated Metabase dashboard.
+
+\begin{figure}[htbp]
+    \centering
+    % Start First Minipage
+    
+        \centering
+        \includegraphics[width=\textwidth]{design/images_content/bechmarking_visualisation.jpg}
+        \caption{Benchmarking Visualisation Example}
+        \label{fig:benchmarking_visualisatio_example}
+
+\end{figure}
+
+\section{Dashboard}
+
+Within the LimeSurvey management console, administrators can track real-time participant progress by navigating to the Responses \& Statistics menu, where the Response Summary button provides an immediate breakdown of full versus incomplete submissions. For a more granular view of entity-specific performance, the Statistics interface includes an Expert Mode that allows users to filter the entire dataset by specific question codes—such as ``Entity Type''—and generate instant bar or pie charts by clicking the Display Charts and View Statistics buttons. This native functionality is ideal for quick audits of requirement fulfillment and identifying dropout points in the survey flow. However, for more complex longitudinal analysis, such as tracking maturity trends over multiple years or creating high-fidelity peer-group visualizations, any functionality not covered by LimeSurvey’s native tools can be seamlessly built in Metabase. Because LimeSurvey stores all data in a structured PostgreSQL backend, Metabase’s powerful SQL integration allows for the creation of custom relational dashboards, cross-tabulations, and advanced time-series trends that go far beyond the standard reporting suite. See an example of LimeSurvey's admin dashboard in \Cref{fig:dashboard}.
+
+\begin{figure}[htbp]
+    \centering
+    % Start First Minipage
+    
+        \centering
+        \includegraphics[width=\textwidth]{design/images_content/dashboard.jpg}
+        \caption{LimeSurvey's management console}
+        \label{fig:dashboard}
+
+\end{figure}
+
+\section{Support role-based access controls}
+
+LimeSurvey implements a robust permissions framework that supports sophisticated role-based access control (RBAC), allowing administrators to partition duties across the survey lifecycle. By navigating to the User Management and Survey Permissions menus, a super-administrator can define granular ``Global'' or ``Survey-specific'' rights, ensuring that survey designers have full creative control over logic and structure while testers are restricted to the ``Preview'' and ``Execute'' functions without the ability to modify core question data. For the data collection phase, respondents are managed through the Participant Table, where unique tokens act as a secondary layer of access control to ensure that only authorized entities can view or submit data. Any specialized reporting requirements or hierarchical visibility—such as allowing a ``Sector Lead'' to see all Banking results while an individual ``Entity User'' sees only their own—can be further extended via Metabase’s Group Permissions, which can be mapped directly to the survey's SQL schema to enforce data row-level security.
+
+\section{Survey Completion by Multiple Colleagues}
+
+To support collaborative completion within a single organization, LimeSurvey utilizes the Participant Table to generate a unique, non-anonymous Access Token for each entity, which serves as a shared persistent key for the assessment. By configuring the Survey Settings to ``Allow multiple responses or update responses with one token'' and enabling ``Token-based response persistence,'' any colleague who possesses the organization’s specific link can access the questionnaire, review previously entered data, and amend responses in real-time. Because the data is tied to the token rather than a browser session, the link can be emailed to multiple stakeholders—such as a Technical Lead and a Compliance Officer—allowing them to contribute to the same record asynchronously until the Final Submit button is clicked. For advanced validation, a ``Review'' group can be created using LimeSurvey’s Question Index to allow a final supervisor to walk through all previous answers on a single page before the organization's submission is locked in the PostgreSQL database.
+
+\section{Link Responses Across Survey Rounds}
+
+To scale this longitudinal assessment for 2,000 participants, LimeSurvey’s Token-Based Response Persistence is combined with the ``Iterative Survey'' methodology to link historical data across rounds. By using a consistent Token Attribute (such as a unique OrgID) across different survey iterations, we can use the ExpressionScript \codeinline{TOKEN:ATTRIBUTE_1} to pull data from a hidden ``Last Round'' question group or a pre-filled table, allowing participants to review and ``reuse'' their previous answers rather than starting from scratch. For the authentication side, the Participant Table serves as the secure gateway; when an entity clicks their unique link in a new round, the system recognizes their persistent identity and can use a JSON-RPC API call or a SQL Join in the backend to display their past maturity scores alongside their current inputs. This multi-round linkage is fully scalable to thousands of entities because the PostgreSQL database treats each ``Round'' as a timestamped entry tied to the same unique Participant ID, which Metabase then visualizes as a Longitudinal Trend Line—enabling respondents to see exactly how their security posture has evolved from their first submission to the present.
+
+\section{Inform Participants how Past and Current Responses are Stored}
+
+To ensure transparency and compliance, LimeSurvey allows to embed a mandatory Data Policy Overlay or ``Consent Page'' at the beginning of the assessment where the Privacy Policy specifically outlines that past and current responses are linked via a unique Organization Token for longitudinal tracking. We can clearly detail the retention periods and processing methods—such as the anonymization of entity names for aggregate peer benchmarking—using the Text Display question type to provide a permanent, downloadable ``Processing Statement'' before the participant begins. This ensures that all participants will be legally informed of how their security data is stored in the PostgreSQL backend and utilized for both their private reports and ENISA's broader sector-wide analysis.
+
+\section{Guarantee Quality and Reliability of Collected Data}
+
+To guarantee data quality and reliability, LimeSurvey utilizes XSS-safe input validation and mandatory response settings to ensure that all participants provide complete, high-fidelity datasets. The administrative back-end facilitates maintenance through the Survey Evolution workflow, where administrators can use the ``Copy Survey'' function to retire obsolete questions while maintaining a consistent Question Code structure for new requirements, ensuring data remains ``usable'' for longitudinal comparisons. To distinguish between participants across rounds, the Central Participant Database (CPDB) tracks a persistent \codeinline{uses_left} or \codeinline{completed} attribute tied to each entity's unique token; this allows the SQL backend to automatically flag a respondent as ``Repeat'' if their ID exists in a previous year’s table or ``First-Time'' if they are a new entry in the PostgreSQL schema. By leveraging these native versioning tools and token attributes, ENISA ensures that every data point is traceable, validated at the point of entry, and accurately categorized for historical trend analysis.
+
+\section{Data Export}
+
+To provide maximum data portability and interoperability, LimeSurvey includes a built-in Export Results interface that allows administrators to extract datasets into universally accepted formats such as CSV, XLSX, and JSON with a single click. This ensures that survey responses are immediately usable for external reporting, spreadsheet analysis, or integration with third-party web services via the RemoteControl 2 API. For deeper technical interoperability or large-scale migrations, the underlying PostgreSQL database can be exported directly through a SQL dump (using tools like \codeinline{pg_dump}), providing a complete, raw snapshot of the relational schema, participant tokens, and historical response tables. This dual-layer approach guarantees that ENISA maintains full ownership and ``portability'' of its data, whether for simple spreadsheet audits or for restoring the entire assessment environment into a new infrastructure.
+
+\section{No Proprietary Formats}
+
+The proposed solution is built entirely on a fully open-source stack, comprising LimeSurvey for data collection, PostgreSQL for relational storage, and Metabase for business intelligence. By utilizing these technologies, the system inherently avoids any proprietary data formats or vendor lock-ins, ensuring that ENISA maintains absolute sovereignty over its information. All response data is stored in standard SQL tables, which can be exported at any time via a PostgreSQL database dump or through native application interfaces into portable formats like CSV, XLSX, and JSON. This ``open-by-design'' architecture guarantees that the entire assessment environment—including survey logic, participant tokens, and historical results—can be migrated to any other standards-compliant platform or infrastructure without restriction or loss of data integrity.
+
+\section{Supporting Services}
+
+To support the specific mission of ENISA, the proposed solution includes comprehensive supporting services designed to bridge the gap between out-of-the-box functionality and specialized policy requirements. Our team provides end-to-end configuration and adaptation, which involves fine-tuning the LimeSurvey core—such as setting up complex ExpressionScript logic for real-time scoring—and customizing the PostgreSQL schema to handle unique entity metadata. Beyond the initial setup, these services extend to the customization of the Metabase visualization layer, where we build bespoke SQL-driven dashboards and ``Management Panels'' tailored to ENISA’s specific reporting KPIs. This ensures the platform is not a static tool, but a flexible environment capable of being adapted continuously to incorporate new regulatory frameworks, modified question sets, or updated benchmarking formulas, ensuring the technical stack remains perfectly aligned with evolving task requirements throughout the survey’s lifecycle.
+
+
+
+
+\chapter{Project team}
+
+\begin{multicols}{2}
+\section{Project Manager}
+
+\begin{wrapfigure}{l}{0.2\textwidth}
+    \centering
+    \includegraphics[width=0.2\textwidth]{design/images_cvs/maria_mateeva_colorised.png}
+    \caption*{Dr. Maria Mateeva-Kazakova, see full CV on p. \pageref{cv:maria}}
+\end{wrapfigure}
+
+Dr. Maria Mateeva-Kazakova is an experienced project manager with over 5 years of professional expertise in leading complex, multi-stakeholder projects. She has a proven track record in managing service contracts and EU-funded initiatives, ensuring delivery of workstreams within agreed timelines and budgets. Maria has successfully coordinated multidisciplinary teams, maintained high standards of quality assurance, and provided strategic oversight across multiple projects simultaneously.
+Maria has extensive consultancy experience with assignments for the European Commission (DG MOVE, DG CONNECT, DG GROW), the European Parliament, the Council of Europe, and various EU agencies including INEA, EASME, and ERCEA. She previously served as Advisor to the Chair of the REGI Committee at the European Parliament. She is currently the Director of the Research, Analysis and Strategy Institute, a GLG Council Member, and a former Associate Consultant at the Centre for Strategy and Evaluation Services in London. Maria holds a PhD in Political Science with First-Class Honours from Paris Sorbonne-University (Paris II Pantheon-Assas).
+Maria’s project management experience includes leading high-value and strategic EU projects such as: Virtual Innovation Consortium (DIGITAL EUROPE Programme, EUR 7 million) – Work package leader for two packages, overseeing strategic project management, quality assurance, and dissemination; Feasibility Study for a Public EU Rating Agency on Environmental and Social Sustainability and Human Rights – European Economic and Social Committee (EESC, ongoing); “The Role and Growing Influence of National Economic and Social Councils” – EESC, 2024; Facilitation Tools for Environmental SMEs in International Ventures – EUropean Water-smart initiative for International Sustainable Development (euWater4i-SD, COSME, 2024); Mapping Cultural Projects and Partnerships in EU External Relations– EESC, 2024; Comparative Legal Analysis of Associations Laws and Regimes in the EU – DG GROW, 2022. All of them include surveys or extensive industry interviews and desk research. 
+
+Maria combines strong interpersonal and communication skills with expertise in risk management, reporting, and contract compliance processes. She is fully proficient in written and spoken English at C1 level, enabling effective collaboration with stakeholders at all levels across international projects.
+
+\section{Senior Expert}
+
+\begin{wrapfigure}{l}{0.2\textwidth}
+    \centering
+    \includegraphics[width=0.2\textwidth]{design/images_cvs/viktor_kazakov.png}
+    \caption*{Viktor Dimitrov, see full CV on p. \pageref{cv:viktor}}
+\end{wrapfigure}
+
+Viktor Dimitrov is a data scientist and machine learning specialist with extensive experience in designing, implementing, and supporting large-scale data platforms across their full lifecycle. With over five years of professional experience working with data-intensive systems and analytical tooling, Viktor combines deep technical expertise with a strong ability to translate complex business requirements into scalable, actionable technical solutions.
+
+Viktor brings extensive, hands-on experience in deploying and optimizing the proposed LimeSurvey -- PostgreSQL -- Metabase stack. As a founder and maintainer of major open-source projects, he specializes in the ``decoupled'' philosophy -- ensuring that data collection, storage, and visualization operate as a unified, high-performance ecosystem. His expertise in PostgreSQL goes beyond basic storage; he focuses on schema optimization and data integrity to ensure that high-concurrency survey environments remain stable. Viktor’s proficiency with Metabase allows for the creation of sophisticated, real-time benchmarking dashboards that transform raw survey responses into actionable cybersecurity maturity insights. Furthermore, his deep background in Linux systems and Docker orchestration ensures that the entire stack is deployed in a hardened, containerized environment, guaranteeing the data residency and security required for sensitive institutional projects.
+
+Viktor has more than three years of hands-on experience working with advanced analytical tools and platforms, particularly in the context of time series analysis and machine learning. As a founder and core maintainer of the widely adopted open-source framework sktime, he has developed a thorough understanding of tool capabilities and limitations, and has consistently advised users and organisations on how to apply these tools effectively in real-world scenarios. His work on sktime, which supports thousands of daily users globally, demonstrates his ability to design reusable data models, build scalable processing pipelines, and maintain robust, production-grade software.
+
+He has a proven track record of bridging the gap between technical and non-technical stakeholders. Viktor is highly skilled at communicating complex technical concepts in a clear and accessible way, enabling informed decision-making and ensuring alignment between business objectives and technical implementation. He regularly collaborates with cross-functional teams to ensure that analytical solutions meet study requirements, data quality standards, and user needs.
+
+Viktor brings strong expertise in configuring, customising, and extending analytical tools to meet study-specific requirements. His experience spans the full data lifecycle, including data collection, ingestion, processing, analysis, and visualisation. He is proficient in structuring and integrating data with common analytics and visualisation tools such as Excel and Power BI, and is experienced in working with standard data formats including CSV, XLSX, and JSON, as well as integrating systems via APIs.
+
+In addition, Viktor has solid experience in deploying and managing data platforms in cloud and hybrid environments, supported by a strong background in Linux systems and network administration. He has implemented automated workflows and optimised data pipelines to ensure efficiency, reliability, and high data quality. His awareness of best practices in user experience design and workflow optimisation further strengthens his ability to deliver effective, user-centred solutions.
+
+Viktor is currently a part-time PhD student in machine learning and statistics at University College London (UCL), where his research focuses on advanced statistical learning methods applied to complex, real-world datasets. He holds a Master’s degree from the University of Sofia and a post-master degree from Sciences Po, Paris. He is fully proficient in English (C1 level and above), with excellent written and verbal communication skills.
+
+Overall, Viktor offers a unique combination of advanced analytical expertise, practical platform engineering experience, and strong stakeholder engagement skills, making him highly suitable for supporting complex, large-scale studies and tool implementations.
+
+\section{Junior Expert}
+
+\subsection{Charles Grandjean}
+
+
+\begin{wrapfigure}{l}{0.15\textwidth}
+    \centering
+    \includegraphics[width=0.15\textwidth]{design/images_cvs/charles_grandjean.png}
+    \caption*{Charles Grandjean, see full CV on p. \pageref{cv:charles}}
+\end{wrapfigure}
+
+Charles Grandjean is a data scientist and systems engineer with over two years of professional experience working with platforms and tools that support large-scale data-driven systems across their full lifecycle. His background combines data engineering, cloud infrastructure, and machine learning, enabling him to effectively contribute to the design, deployment, and operation of robust analytical platforms aligned with study and business requirements.
+Charles has hands-on experience with a range of modern tools and platforms, particularly in cloud-based environments (AWS), data processing pipelines, and monitoring systems. He demonstrates a strong understanding of the capabilities and limitations of these tools, gained through practical experience deploying and maintaining production-grade systems, including machine learning pipelines and large-scale log ingestion and analysis workflows. He has consistently advised on and implemented effective approaches to using these tools in operational and analytical contexts. 
+He has proven ability to configure, customise, and extend tool functionality to meet specific project and study needs. His work includes building automated pipelines, configuring cloud services such as SageMaker and EC2, and developing scripts in Python, Bash, and PowerShell to support system provisioning, data processing, and workflow automation. This experience ensures flexibility and adaptability in tailoring solutions to evolving requirements.
+
+Charles is well-versed in end-to-end data workflows, including data collection, ingestion, processing, analysis, and visualisation. He has developed dashboards and reporting tools, as well as data pipelines supporting analytics and research activities. He is also familiar with commonly used analytics and visualisation tools such as Excel, and has experience integrating data across systems to support decision-making processes.
+
+Charles is proficient in the deployment and operational management of LimeSurvey and Metabase, specifically within integrated open-source ecosystems. He has experience configuring LimeSurvey for complex data collection requirements—including the management of participant tokens and multi-user collaboration—and connecting these inputs to PostgreSQL backends. Furthermore, he is skilled in using Metabase to build automated, real-time dashboards that translate raw survey data into visual benchmarks, ensuring that technical metrics are accessible to non-technical stakeholders.
+
+His technical expertise is complemented by a solid understanding of best practices in user experience, workflow optimisation, and data quality. He has worked in production-critical environments where reliability, performance monitoring, and data integrity are essential, implementing monitoring solutions (e.g., Nagios, Zabbix, ELK stack) and ensuring high standards of system performance and data governance.
+In addition, Charles is familiar with system integration practices, including the use of APIs and standard data formats such as CSV, XLSX, and JSON. He has contributed to API-based systems and data exchange workflows, supporting interoperability between components and platforms.
+
+Charles has demonstrated the ability to collaborate effectively with both technical and non-technical stakeholders, contributing to cross-functional projects and ensuring that technical solutions align with operational needs. He is proficient in both written and spoken English (IELTS 7.5, equivalent to C1 level), as well as a native French speaker, enabling clear communication in international and multidisciplinary environments.
+
+Overall, Charles offers a strong combination of platform engineering, data science, and operational experience, making him well-suited to supporting large-scale studies and tool-driven analytical workflows.
+
+\subsection{Vulturar Radu}
+
+\begin{wrapfigure}{l}{0.2\textwidth}
+    \centering
+    \includegraphics[width=0.2\textwidth]{design/images_cvs/vulturar_radu.png}
+    \caption*{Vulturar Radu, see full CV on p. \pageref{cv:vulturar}}
+\end{wrapfigure}
+
+Vulturar Radu is an experienced System Administrator with over two years of professional experience working with platforms and tools that support large-scale, data-driven environments across their full lifecycle. His expertise spans system deployment, configuration, monitoring, and optimisation, with a strong focus on Linux-based infrastructures and secure, high-availability systems.
+He has extensive hands-on experience installing, configuring, and maintaining enterprise-grade servers, including web, application, and database platforms (e.g., Apache, Nginx, MySQL, PostgreSQL). Through this work, he has developed a solid understanding of the capabilities and limitations of the tools and platforms he uses, and has demonstrated the ability to apply them effectively in production environments, ensuring reliability, performance, and security.
+
+Vulturar Radu has proven ability to configure, customise, and extend system functionality to meet specific operational and study-related needs. He has developed automation scripts in Bash and Python to streamline system provisioning, configuration management, and maintenance tasks, enabling efficient and scalable workflows tailored to project requirements.
+He is familiar with end-to-end data workflows, including data collection, processing, and analysis, particularly through his experience with system monitoring tools such as Nagios and Zabbix, as well as log analysis and reporting. His work in Security Operations Centre (SOC) environments further strengthens his ability to handle large volumes of data, analyse events, and produce actionable insights. He also has experience using tools such as Excel for reporting and operational tracking.
+
+With a strong awareness of best practices in user experience, workflow optimisation, and data quality, he has implemented monitoring, backup, and disaster recovery solutions that ensure data integrity, minimise downtime, and support continuous operations. His approach emphasises efficiency, reliability, and alignment with organisational needs.
+
+Additionally, Vulturar Radu is familiar with system integration concepts, including working with APIs and common data formats such as CSV, XLSX, and JSON, supporting interoperability between systems and tools. He is experienced in managing access controls, security configurations, and infrastructure hardening, ensuring that systems meet both operational and security requirements.
+He demonstrates strong communication and collaboration skills, working effectively within teams and responding to operational and security incidents in line with established procedures. He is proficient in both written and spoken English (C1 level), enabling clear communication in professional and international environments.
+
+\section{Who is doing what}
+
+
+Dr. Maria Mateeva-Kazakova - Project Management (PM)
+
+    \begin{itemize}
+        \item Oversee the analysis workflow and ensure deadlines for deliverables.
+        \item Coordinate with ENISA for feedback on outputs.
+        \item Continuous quality assurance, risk management, stakeholder engagement, reporting to ENISA.
+    \end{itemize}
+    
+Viktor Kazakov - Senior Expert (SE) 
+
+    \begin{itemize}
+        \item Expert design and validation at all stages, ensuring methodology, data, and analysis meet EU standards.
+        \item Perform benchmarking identify trends, patterns, and performance gaps.
+        \item Develop longitudinal comparisons and visualisation mock-ups.
+    \end{itemize}
+    
+Vulturar Radu, Charles Grandjean - Junior Experts (JE)  
+
+    \begin{itemize}
+        \item Support data analysis, create charts/visuals (ex. (longitudinal benchmarking visuals), prepar comparison outputs.
+        \item Ensure analysis is aligned with methodology and KPIs.
+        \item Day-to-day support, technical implementation, data handling.
+    \end{itemize}
+    
+\end{multicols}
+\chapter{Project management and quality assurance}
+
+\section{Project Management Approach \& Methodology}
+
+\subsubsection{Overall Approach}
+
+The project will follow a structured, hybrid methodology that combines
+PRINCE2-style governance ensuring robust control, comprehensive
+documentation, and clear accountability -- with Agile delivery practices
+that enable flexibility, iterative outputs, and continuous feedback.
+This integrated approach provides strong oversight and traceability
+throughout the project lifecycle, while allowing adaptability to
+evolving requirements and ensuring continuous alignment with the
+expectations of~ENISA.
+
+\subsubsection{Project Governance \& Communication}
+
+The governance structure for the project will ensure clear roles,
+responsibilities, and accountability across all activities. The Project
+Manager (PM) will hold overall responsibility for delivery and act as
+the primary point of contact with~ENISA. The Senior expert will oversee
+the execution of Tasks 1--4, ensuring that all technical work is
+delivered to the required standards.
+
+The communication plan is designed to ensure continuous alignment and
+transparency with ENISA. Bi-weekly virtual meetings will be held to
+provide progress updates, review risks, and validate interim outputs. In
+addition, ad-hoc meetings will be organised when critical issues arise,
+enabling timely decision-making and mitigation. Internally, monthly
+review meetings will be conducted to assess progress, ensure delivery
+readiness, and maintain consistent quality across all project
+deliverables.
+
+\subsubsection{Project Planning}
+
+The project will begin with a structured kick-off phase, during which a
+detailed project plan will be submitted prior to the kick-off meeting
+with~ENISA. This plan will be reviewed and validated jointly during the
+meeting and subsequently finalised based on the feedback received. The
+project plan will provide a comprehensive roadmap for execution,
+ensuring clarity, alignment, and effective coordination from the outset.
+
+The plan will include a detailed scheduling of tasks, supported by a
+Work Breakdown Structure (WBS) covering Tasks 1--4, along with a clearly
+defined timeline outlining dependencies, sequencing, and resource
+allocation per activity. Key milestones and critical activities---such
+as the kick-off meeting, completion of each task, submission of draft
+deliverables, review and validation cycles, and final deliverables
+submission---will be identified. Particular attention will be given to
+defining the critical path to minimise risks of delays and ensure timely
+delivery.
+
+\subsubsection{Risk Management}
+
+A proactive risk management approach will be adopted throughout the
+project lifecycle. Key risks may include delays in deliverables,
+constraints in resource availability, stakeholder misalignment, and
+issues related to data sensitivity and confidentiality. These risks will
+be systematically identified, assessed, and documented.
+
+Appropriate mitigation measures will be implemented, including the
+allocation of buffer time within the schedule, regular stakeholder
+engagement through bi-weekly meetings, the provision of backup resources
+for critical roles, and strict adherence to confidentiality protocols. A
+dynamic risk register will be maintained and regularly reviewed in
+collaboration with ENISA to ensure timely identification and mitigation
+of emerging risks.
+
+\subsubsection{Quality Assurance \& Peer Review}
+
+A robust quality assurance framework will be applied to ensure that all
+deliverables meet the standards and expectations of ENISA. This will
+include the use of predefined templates, guidelines, and quality
+checklists to maintain consistency and completeness across outputs.
+
+All deliverables will undergo a structured internal peer review process
+prior to submission, including technical validation, editorial review,
+and compliance checks. Continuous improvement will be ensured by
+systematically incorporating feedback received from ENISA into
+subsequent deliverables, enabling iterative refinement and enhancement
+of project outputs.
+
+\subsubsection{Deliverables Management}
+
+All outputs related to Tasks 1--4 will be clearly documented,
+version-controlled, and submitted in accordance with agreed timelines.
+Each deliverable will be comprehensive and transparent, including a
+description of the methodology applied, evidence of the work performed,
+and all relevant supporting data and analysis. This approach will ensure
+traceability, accountability, and ease of validation.
+
+\subsubsection{Expertise \& Resource Allocation}
+
+The contractor will allocate suitably qualified experts to each task
+area, ensuring that all activities are carried out by personnel with
+proven experience in similar ENISA or EU-level projects. Resources will
+be made available throughout the entire project lifecycle to ensure
+continuity and consistency.
+
+The project plan will include a dedicated section detailing the team
+structure, clearly defined roles and responsibilities, and references to
+previous relevant projects, demonstrating the contractor's expertise and
+capability to successfully deliver the assignment.
+
+\subsubsection{Confidentiality \& Conflict of Interest}
+
+Given the sensitivity of the activities, strict measures will be
+implemented to ensure confidentiality and avoid conflicts of interest.
+All work will be conducted in full compliance with the Framework
+Contract (FWC) requirements, including secure handling and storage of
+information and restricted access to sensitive data.
+
+The contractor will formally declare the absence of conflicts of
+interest and will continuously monitor for any potential issues. Should
+any conflict arise, it will be immediately reported and mitigated in
+accordance with established procedures.
+
+\subsubsection{Tools \& Reporting}
+
+A project management tool MS Project will be used to support planning, tracking, and
+reporting activities. Shared document repositories will be established
+to ensure transparency and facilitate collaboration, while progress
+tracking dashboards will provide clear and up-to-date insights into
+project status and performance.
+
+\subsubsection{Success Factors}
+
+The successful delivery of the project will depend on strong
+collaboration with ENISA, the timely delivery of high-quality outputs,
+proactive and effective risk management, and clear, continuous
+communication throughout the project lifecycle.
+
+\section{Project Plan (March 2026 -- November 2026)}
+
+\textbf{Project Start (T0):}~Mid-March 2026 (Contract Signature)\\
+\textbf{Total Duration:}~\textasciitilde8 months
+
+\subsubsection{Phase 1: Project Initiation (T0 $\xrightarrow{}$ T0 + 1 week)}
+
+\textbf{Key Activities}
+
+\begin{itemize}
+\item
+  Contract signature (T0 $\xrightarrow{}$ mid-March 2026)
+\item
+  Kick-off meeting (within 2 calendar days)
+\item
+  Confirm governance, roles, communication plan
+\item
+  Validate methodology for surveys \& benchmarking
+
+  \textbf{Milestones}
+\end{itemize}
+
+\begin{itemize}
+\item
+  Contract signed
+\item
+  Kick-off meeting completed (T0 + 2 days)
+\item
+  Project plan \& methodology approved
+\end{itemize}
+
+\subsubsection{Phase 2: Survey Design \& Deployment (T0 $\xrightarrow{}$ T0 + 3 weeks)}
+
+\textbf{Key Activities}
+
+\begin{itemize}
+\item
+  Design~\textbf{entity \& authority surveys (R1)}
+\item
+  Develop~\textbf{peer benchmarking module (R3)}
+\item
+  Define KPIs, indicators, and scoring model
+\item
+  Pilot testing and validation
+\item
+  Deploy surveys
+
+  \textbf{Deliverables}
+\end{itemize}
+
+\begin{itemize}
+\item
+  ~\textbf{R1:}~Deployed entity and authority surveys
+\item
+  \textbf{R3:}~Peer benchmarking module linked to survey
+
+  \textbf{Milestones}
+\end{itemize}
+
+\begin{itemize}
+\item
+  Surveys deployed (T0 + 3 weeks)
+\item
+  Benchmarking module operational
+\end{itemize}
+
+~\textbf{Expected timeframe:}~End March -- mid April 2026
+
+\subsubsection{Phase 3: Dashboard Development (T0 + 3 weeks $\xrightarrow{}$ T0 + 4 weeks)}
+
+\textbf{Key Activities}
+
+\begin{itemize}
+\item
+  Design and develop~\textbf{dynamic dashboard (R5)}
+\item
+  Integrate survey inputs and benchmarking logic
+\item
+  Create visualisations and user interface
+\item
+  Internal testing and refinement
+
+  \textbf{Deliverable}
+\end{itemize}
+
+\begin{itemize}
+\item
+  ~\textbf{R5:}~Dynamic dashboard
+
+  \textbf{Milestones}
+\end{itemize}
+
+\begin{itemize}
+\item
+  Dashboard delivered (T0 + 4 weeks)
+\end{itemize}
+
+~\textbf{Expected timeframe:}~No later than end April 2026
+
+\subsubsection{Phase 4: Data Collection \& Processing (T0 + 1 month $\xrightarrow{}$ T0 + 7 months)}
+
+\textbf{Key Activities}
+
+\begin{itemize}
+\item
+  Monitor survey responses
+\item
+  Ensure stakeholder engagement and participation
+\item
+  Data validation, cleaning, and sanitisation
+\item
+  Standardise datasets for analysis
+\item
+  Maintain data quality controls
+
+  \textbf{Deliverable}
+\end{itemize}
+
+\begin{itemize}
+\item
+  ~\textbf{R2:}~Cleaned and structured dataset for analysis
+
+  \textbf{Milestones}
+\end{itemize}
+
+\begin{itemize}
+\item
+  Data collection completed
+\item
+  Dataset cleaned and delivered
+\end{itemize}
+
+\textbf{Deadline:}~End October 2026 (or shortly after survey closure)
+
+\subsubsection{Phase 5: Benchmarking \& Analysis (T0 + 6 months $\xrightarrow{}$ T0 + 8
+months)}
+
+\textbf{Key Activities}
+
+\begin{itemize}
+\item
+  Perform~\textbf{longitudinal benchmarking analysis}
+\item
+  Compare current vs past data
+\item
+  Identify trends, patterns, and performance gaps
+\item
+  Develop visual comparison models
+
+  \textbf{Deliverable}
+\end{itemize}
+
+\begin{itemize}
+\item
+  ~\textbf{R4:}~Longitudinal benchmarking outputs (mock-ups/visual
+  comparisons)
+
+  \textbf{Milestones}
+\end{itemize}
+
+\begin{itemize}
+\item
+  Benchmarking analysis completed
+\item
+  Visual comparison outputs delivered
+\end{itemize}
+
+\textbf{Deadline:}~End November 2026
+
+Throughout the project lifecycle, a set of cross-cutting activities will
+be carried out to ensure consistency, quality, and effective
+coordination with~ENISA. Stakeholder engagement will be maintained
+through regular updates and ongoing coordination with ENISA, alongside
+dedicated support provided to survey participants to facilitate their
+involvement and ensure smooth data collection processes.
+
+In parallel, continuous quality assurance measures will be applied to
+validate tools, data, and outputs at all stages of the project. Risk
+management will also be embedded as an ongoing activity, with particular
+attention given to monitoring response rates and proactively addressing
+any delays in data collection to minimise impact on the overall timeline
+and deliverables.
+
+\subsubsection{Timeline Summary}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.1448}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4001}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4551}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Deliverable}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Description}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Deadline}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{R1} & Deployed surveys & T0 + 3 weeks (End Mar--Mid Apr 2026) \\
+\textbf{R3} & Benchmarking module & T0 + 3 weeks \\
+\textbf{R5} & Dynamic dashboard & T0 + 4 weeks (End Apr 2026) \\
+\textbf{R2} & Cleaned dataset & End October 2026 \\
+\textbf{R4} & Longitudinal benchmarking visuals & End November 2026 \\
+\end{longtable}
+
+\subsubsection{Key Dependencies}
+
+\begin{itemize}
+\item
+  R5 (dashboard) depends on R1 \& R3
+\item
+  R2 depends on survey completion
+\item
+  R4 depends on cleaned data (R2)
+\end{itemize}
+
+\subsection{Risks \& Mitigation}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.4054}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5946}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Risk}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Mitigation}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Low survey response rate & Early engagement + reminders \\
+Data inconsistency & Validation rules + cleaning protocols \\
+Tight early deadlines & Parallel development (R1, R3, R5) \\
+Delays in analysis & Predefine benchmarking models early \\
+\end{longtable}
+
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%--------------------APPENDICES-------------------------%%%%%%%%%%%%%%%%%%%%%%
+	
+	
+	\begin{appendices}
+
+    			\include{chapters/ras_cv}
+
+  %               \include{chapters/sla_proposal}
+  %   			\include{chapters/responses_to_scenarios}
+
+		% {	
+		% 	\fontsize{10pt}{12pt}\selectfont
+		% 	\include{chapters/cv_summary}
+		% 	\include{chapters/ras_cv}
+		% }
+		
+		
+	\end{appendices}
+	
+	
+	
+	\include{chapters/last_page}
+	
+	
+	
+	
+\end{document}

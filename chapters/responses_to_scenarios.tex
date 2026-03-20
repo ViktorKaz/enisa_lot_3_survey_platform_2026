@@ -1,0 +1,896 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%RESPONSES TO SCENARIOS %%%%%%%%%%%%%%%%%%%%%%
+
+\chapter{Responses to Scenarios}\label{chap:responses_to_scenarios}
+
+
+
+
+\section{Scenario 1: Ex-Post Service Support (Incident Response)}
+
+
+Our proposed Incident Response (IR) service for Scenario 1 is structured to meet the requirements of the Terms of Reference (Part 2, Section 2.2.2). The methodology integrates ENISA CSIRT Maturity Framework, NIST SP 800-61r2 (“Computer Security Incident Handling Guide”), and ISO/IEC 27035 (“Information Security Incident Management”), ensuring that all phases of the IR lifecycle are executed to internationally recognised standards.
+The contractor team will support ENISA in incident analysis, forensic artefact handling, and coordinated response execution, covering the following service areas:
+
+\subsection{Support Information Security Incident Analysis}
+
+The contractor will deliver structured support for incident analysis in accordance with ISO/IEC 27035-1 Clauses 7.2–7.4 and ENISA CSIRT service “Incident Analysis and Coordination”, including:
+
+
+
+\begin{itemize}
+	\item  Collection and Analysis of Evidence
+	\begin{itemize}
+		\item Collection of digital artefacts remotely or on-site, following chain-of-custody procedures consistent with ISO/IEC 27037 (Digital Evidence Handling).
+		\item Use of secure forensic imaging and evidence preservation tools (e.g. FTK Imager, EnCase, Autopsy).
+	\end{itemize}
+	
+	\item Application of Standards and Best Practices
+	\begin{itemize}
+		\item Incident triage and classification guided by NIST SP 800-61r2 Section 3.2 (“Detection and Analysis”).
+		\item Application of ENISA’s Good Practice Guide on Incident Management for contextual classification and severity scoring.
+	\end{itemize}
+	
+	\item Incident Triage
+	\begin{itemize}
+		\item 	Prioritisation of ransomware alerts against healthcare critical systems.
+		\item Verification of scope: compromised endpoints, servers, and AD domain controllers.
+		\item Early decision support to ENISA and beneficiary on containment urgency.
+	\end{itemize}
+	
+	\item Information Collection
+	\begin{itemize}
+		\item Advice on structured log gathering (Windows Event logs, AD security logs, network traffic flows).
+		\item Guidance on securing volatile memory captures, registry dumps, and disk images for subsequent forensic analysis.
+	\end{itemize}
+	
+	\item Root Cause Analysis (RCA)
+	\begin{itemize}
+		\item  Establishment of initial infection vector (phishing, RDP exploitation, supply chain compromise).
+		\item Verification of lateral movement techniques (Pass-the-Hash, AD escalation).
+		\item Documentation of RCA using ISO/IEC 27035-2 “Guidelines for Incident Response”.
+	\end{itemize}
+	
+	\item Cross-Incident Correlation
+	\begin{itemize}
+		\item Assessment of similarities with previous ransomware incidents in the ENISA network.
+		\item Threat intelligence enrichment (MITRE ATT\&CK mapping, IOC correlation, shared TTPs).
+		\item Evaluation of potential cross-border implications, especially where patient data may have been exfiltrated outside the beneficiary Member State.
+	\end{itemize}
+	
+\end{itemize}
+
+\subsection{Support Artefact and Forensic Evidence Analysis}
+
+The contractor will provide full-spectrum forensic artefact analysis in accordance with ENISA CSIRT framework service “Forensic Analysis”, ISO/IEC 27041 (Incident Investigation Principles), and NIST SP 800-101 (Guidelines on Mobile Device Forensics). Activities will include:
+
+
+\begin{itemize}
+	\item  Artefact \& Evidence Analysis on Demand
+	\begin{itemize}
+		\item  Immediate forensic analysis upon ENISA activation.
+		\item Adherence to chain-of-custody and evidence admissibility principles.
+	\end{itemize}
+	
+	\item Compliance with Standards and Best Practices
+	\begin{itemize}
+		\item 	 Structured forensic methodology based on ISO/IEC 27035-1 and 27035-2.
+		\item Secure evidence preservation, validation of forensic images, and controlled lab environments.
+	\end{itemize}
+	
+	\item Multi-Technology Coverage
+	\begin{itemize}
+		\item 	Workstations and servers (Windows/Linux/MacOS).
+		\item Mobile devices (Android, iOS) for potential initial infection vectors.
+		\item Industrial Control Systems (ICS) in the hospital environment (where relevant, e.g. building management or medical devices).
+		\item IoT medical equipment, hypervisors, and cloud-hosted hospital applications (Microsoft Azure/365).
+	\end{itemize}
+	
+	\item Log Analysis at Scale
+	\begin{itemize}
+		\item  Processing of large log datasets (>1 TB) using big-data forensic tools (e.g. ELK Stack, Splunk, Timesketch).
+		\item Correlation of system, application, firewall, and Active Directory event logs.
+		\item Identification of lateral movement and persistence based on MITRE ATT\&CK TTPs.
+	\end{itemize}
+	
+	\item Specialised Analytical Techniques
+	\begin{itemize}
+		\item  Media and Surface Analysis: Recovery of encrypted or partially deleted files.
+		\item Reverse Engineering: Disassembly of ransomware binaries to understand encryption methods, command-and-control protocols, and persistence mechanisms.
+		\item Runtime/Dynamic Analysis: Execution of samples in sandboxed environments to observe behaviour.
+		\item Comparative Analysis: Matching artefacts against known ransomware families (via ENISA threat intel feeds, VirusTotal, MISP).
+	\end{itemize}
+	
+\end{itemize}
+
+\subsection{Incident Response Lifecycle Execution}
+Building on the above services, the contractor’s Incident Response Team (IRT) will deliver all phases of IR (identification, containment, eradication, recovery, lessons learned), coordinated by a dedicated Incident Manager and executed by on-site and remote teams.
+
+ENISA retains strategic oversight and beneficiary liaison, while the contractor provides technical execution. Reporting will use ENISA CSIRT template structures, ensuring transparency and transferability of lessons across the Union.
+
+\subsection{Service Size Classification}
+
+Using NIST SP 800-61r2 scoping methodology and ISO/IEC 27035 incident categorisation, the ransomware incident is assessed as a Medium IR Engagement, justified by:
+\begin{itemize}
+	\item  400 endpoints (mid-sized).
+	\item AD compromise with high impact on IT operations.
+	\item Suspected GDPR personal data breach.
+	\item SME hospital as an essential entity under NIS2.
+\end{itemize}
+
+\subsection{Delivery Capacity}
+
+While executing this medium engagement, the contractor retains capacity to:
+\begin{itemize}
+	\item 	 Manage two small-scale IR incidents in parallel, or
+	\item Manage one small-scale IR incident plus one preparedness service.
+\end{itemize}
+
+This is consistent with ENISA’s CSIRT capacity planning guidelines.
+
+
+\subsection{Workflow Estimate}
+
+
+\begin{tabular}{p{5cm}p{5cm}p{2cm}p{2cm}}
+	\textbf{Expert Profile} & \textbf{Role in Engagement} & \textbf{Days} & \textbf{PCT Allocation} \\
+	\hline
+	Senior IR Expert & Lead IR, AD recovery, GDPR impact assessment & 30 & 30\% \\
+	Forensic Specialist & Artefact analysis, reverse engineering, evidence chain validation & 20 & 20\% \\
+	IR Analyst & Log analysis, endpoint triage, recovery support & 30 & 30\% \\
+	Cybersecurity Trainer & Lessons learned, hospital staff awareness, post-incident workshops & 10 & 10\% \\
+	Incident Manager & ENISA liaison, coordination, SLA oversight & 10 & 10\% \\
+	\textbf{TOTAL} & {} & \textbf{100} & \textbf{100\%} \\
+	\hline 
+	
+\end{tabular}
+
+\vspace{1em}
+
+By embedding ENISA CSIRT service taxonomy, ISO/IEC 27035 structured methodology, and NIST SP 800-61r2 lifecycle guidance, this proposal ensures that the beneficiary hospital will not only recover effectively from the ransomware incident but also achieve measurable improvement in resilience, cyber hygiene, and preparedness.
+The proposed service directly supports ENISA’s mandate to strengthen cybersecurity across Member States, while ensuring compliance with NIS2 and GDPR obligations.
+
+\section{Scenario 2: Ex-Ante Service Support (Penetration Testing)}
+
+
+
+The proposed approach leverages internationally recognised methodologies such as the ENISA Adversarial Attack Simulation guidelines, NIST SP 800-115 (Technical Guide to Information Security Testing and Assessment), the OWASP Testing Guide v4, and ISO/IEC 27002:2022 security control validation practices.
+Our service delivery framework ensures that the penetration testing exercise is:
+\begin{itemize}
+	\item Systematic and standards-driven.
+	\item Executed with due regard for the sensitive role of the beneficiary (SME energy provider).
+	\item Delivered within the required 10 working days on-site, supported by remote analysis and reporting.
+\end{itemize}
+
+
+\subsection{Methodology \& Technical Approach}
+
+Our methodology integrates NIST SP 800-115’s technical testing cycle, OWASP Web Security Testing Guide (WSTG) for web applications, and ENISA Threat Landscape considerations to align with EU priorities.
+\subsubsection*{ Stage 1: Test Planning \& Preparation}
+\begin{itemize}
+	\item Define scope, rules of engagement, and escalation procedures.
+	\item Conduct a risk assessment in line with ISO/IEC 27002 control A.12.6 (Technical Vulnerability Management).
+	\item Ensure all activities are compliant with ENISA CSIRT Maturity Framework principles on responsible testing and reporting.
+\end{itemize}
+
+\subsubsection*{Stage 2: Exploration \& Enumeration}
+\begin{itemize}
+	\item Network discovery: Active/passive reconnaissance to map the IT infrastructure.
+	\item Enumeration: Identification of exposed services, users, shares, and endpoints.
+	\item Web application profiling: URL structure, session management, authentication mechanisms.
+	\item Standards: NIST SP 800-115 (Discovery Phase) and OWASP WSTG-INFO Gathering.
+\end{itemize}
+
+\subsubsection*{Stage 3: Vulnerability Identification}
+\begin{itemize}
+	\item Automated and manual vulnerability assessment (CVE/CWE/NVD referenced).
+	\item Weakness identification aligned with ISO/IEC 27002 Annex A.12.6.1.
+	\item Web application checks: OWASP Top 10 (Injection, Broken Auth, XSS, SSRF, etc.).
+\end{itemize}
+
+
+
+\subsubsection*{Stage 4: Exploitation \& Impact Assessment}
+
+\textbf{Overview}
+In the exploitation phase we perform controlled, proof-of-concept (PoC) exploitation aligned with NIST SP 800-115 and ENISA penetration testing guidance. All active exploitation is authorised under the rules of engagement, logged, and performed so as to minimise service disruption while providing conclusive evidence of risk. Where full exploitation could meaningfully disrupt hospital/energy services, we will: (a) execute safe PoCs (demonstrating feasibility without persistent change), (b) capture forensic evidence, and (c) immediately revert or contain all test actions. All steps and artefacts will be documented to support remediation and possible follow-up validation.
+Below we describe typical attack paths and web application techniques we will test, the expected impact to an SME energy provider, the observable indicators we will collect, and recommended mitigations and prioritisation. Each item references accepted testing procedures (NIST SP 800-115, OWASP WSTG) and incident management controls (ISO/IEC 27035).
+
+\textbf{Active Directory (AD) / Windows Environment — Attack Paths, Indicators \& Impact}
+\begin{enumerate}
+	\item Initial Access \& Credential Harvesting
+	\begin{itemize}
+		\item  Techniques tested: Phishing simulation (if authorised), exploitation of exposed RDP/SMB/WinRM services, weak service account credentials, and client-side exploit vectors.
+		\item Tools/approach: Passive reconnaissance → credential enumeration → targeted credential harvesting (memory/LSASS dumps only where authorised, using safe capture and rollback procedures). We use credential-harvesting PoC methods consistent with NIST testing guidance and strict chain-of-custody.
+		\item Indicators collected: Suspicious authentication failures, unexpected logins from foreign IPs, abnormal process creation on endpoints, presence of credential-dumping tools.
+		\item Impact: Compromise of initial user credentials can enable privilege escalation and lateral movement, leading to data exfiltration and operational disruption.
+	\end{itemize}
+	
+	\item Pass-the-Hash / Overpass-the-Hash / Pass-the-Ticket
+	\begin{itemize}
+		\item  What we test: Ability to reuse NTLM hashes or Kerberos tickets to authenticate laterally without knowing plaintext passwords.
+		\item Indicators: Unusual NTLM authentication patterns, Kerberos ticket anomalies, logins from service accounts on unexpected hosts.
+		\item Impact: Unauthorized domain access, pivoting to critical servers (e.g., domain controllers, file servers), potential full domain compromise.
+		\item Mitigations: Enforce Kerberos armoring, disable NTLM where possible, implement strong credential protection (LSA protection, Credential Guard), rotate service account credentials.
+	\end{itemize}
+	
+	\item Kerberoasting
+	\begin{itemize}
+		\item  What we test: Enumeration of service principal names (SPNs), requesting service tickets and attempting offline cracking of service account hashes.
+		\item Indicators: High volume of TGS requests for SPNs, unusual ticket requests.
+		\item Impact: If service account passwords are weak, attackers can escalate privileges and compromise high-value services.
+		\item Mitigations: Use long/complex service account passwords, managed service accounts, and monitor Kerberos ticket request patterns.
+	\end{itemize}
+	
+	\item Golden Ticket / DCSync / AD Replication Abuse
+	\begin{itemize}
+		\item What we test: Ability to obtain Kerberos TGT forging artefacts, and where feasible, test detection of replication abuse (DCSync) using read-only PoCs and log-based detection checks. We will not perform destructive domain controller modifications.
+		\item Indicators: Abnormal replication requests, changes in krbtgt password age, abnormal NTLM/Kerberos anomalies.
+		\item Impact: Full domain takeover, creation of persistent backdoors, and prolonged undetected presence.
+		\item Mitigations: Protect krbtgt, restrict replication privileges, implement Tiered administration and privileged access management.
+	\end{itemize}
+	\item Lateral Movement (SMB, WMI, PSExec, RDP)
+	\begin{itemize}
+		\item What we test: Pivoting techniques (PSExec-like behaviour, WMI execution, scheduled tasks), exposure of admin shares, and RDP access to critical machines.
+		\item Indicators: Remote command execution logs, creation of scheduled tasks, unusual SMB session patterns.
+		\item Impact: Rapid spread to file servers, domain controllers, and critical business systems causing widespread disruption.
+		\item Mitigations: Least privilege, remove local admin rights, endpoint protection tuned to block lateral tooling, network segmentation, MFA for RDP.
+	\end{itemize}
+	
+	\item Privilege Escalation \& Persistence
+	\begin{itemize}
+		\item  What we test: Local privilege escalation exploits (configuration/patch gaps) and the presence of persistence mechanisms (services, scheduled tasks, startup items).
+		\item Indicators: Installation of new services, altered scheduled tasks, suspicious registry Run keys.
+		\item Impact: Persistent foothold enabling long-term exfiltration or sabotage.
+		\item Mitigations: Harden endpoints, timely patching, application allowlisting, EDR capability to block persistence patterns.
+	\end{itemize}
+	
+\end{enumerate}
+
+\textbf{Web Application — Attack Techniques, Indicators \& Impact}
+\begin{enumerate}
+	\item Injection (SQL, OS, LDAP)
+	\begin{itemize}
+		\item Testing approach: Parameter tampering and payload injection per OWASP WSTG-INJECTION methods. Use blind/union-based SQLi PoCs where safe.
+		\item Indicators: Unexpected database error messages, abnormal query latency, evidence of executed injected payloads in logs.
+		\item Impact: Data disclosure (customer/employee/pipeline records), manipulation of backend state, potential pivot to internal network (via injection into backend services).
+		\item Mitigations: Parameterised queries/ORM, input validation, WAF rules, output encoding.
+	\end{itemize}
+	\item Broken Authentication \& Session Management
+	\begin{itemize}
+		\item Testing approach: Credential stuffing checks, session fixation, weak password policies, insecure token generation.
+		\item Indicators: Repeated successful logins from diverse IPs, session tokens reused across accounts.
+		\item Impact: Account takeover of administrative/web portal accounts, unauthorized transactions/configuration changes.
+		\item Mitigations: Enforce MFA, secure cookie flags, short session lifetimes, robust password policies.
+	\end{itemize}
+	
+	\item Cross-Site Scripting (XSS) \& CSRF
+	\begin{itemize}
+		\item 	 Testing approach: Stored/reflected XSS checks and CSRF token validation tests.
+		\item Indicators: Reflected payloads in responses, successful CSRF PoC changing state.
+		\item Impact: Account takeover, session hijacking, forging of actions on behalf of privileged users.
+		\item Mitigations: Output encoding, CSP, validated CSRF tokens, input sanitisation.
+	\end{itemize}
+	
+	\item Authorization Flaws / IDOR / Business Logic
+	\begin{itemize}
+		\item  Testing approach: Forced browsing, direct object reference enumeration, role-based access control checks, business flow manipulation.
+		\item Indicators: Access to resources without authorization, ability to change other users’ data, privilege escalation via web flows.
+		\item Impact: Data tampering, fraudulent transactions, leakage of sensitive configuration (eg. energy pricing or critical configuration).
+		\item Mitigations: Enforce server-side access checks, implement robust RBAC, input validation, and functional test suites.
+	\end{itemize}
+	
+	\item Server-Side Request Forgery (SSRF) \& Open Redirects
+	\begin{itemize}
+		\item Testing approach: SSRF payloads to access internal services (metadata endpoints) where permitted by scope; open redirect enumeration.
+		\item Indicators: Outbound HTTP requests to internal addresses, access logs showing internal endpoint calls.
+		\item Impact: Discovery of internal-only services, potential access to cloud metadata (leading to credential theft in misconfigured cloud deployments).
+		\item Mitigations: Block internal network access from web app containers, validate/whitelist outbound URLs.
+	\end{itemize}
+	
+	\item Unsafe File Upload \& Remote Code Execution (RCE)
+	\begin{itemize}
+		\item Testing approach: Upload malformed files, test filetype/content validation, and sandboxed execution paths. Use safe, non-destructive PoCs.
+		\item Indicators: Files accepted with executable content, processing by backend components, error logs indicating code paths executed.
+		\item Impact: Remote code execution, backdoor deployment, full server compromise.
+		\item Mitigations: Strict file type validation, store uploads outside webroot, use content scanners.
+	\end{itemize}
+	
+	\item Cloud / Storage Misconfiguration
+	\begin{itemize}
+		\item Testing approach: Test for public S3/Blob containers linked to portal, misconfigured IAM roles.
+		\item Indicators: Publicly accessible buckets, overly-broad IAM policies.
+		\item Impact: Significant data leakage, exposure of backups or credentials.
+		\item Mitigations: Harden storage ACLs, least-privilege IAM, periodic access audits.
+	\end{itemize}
+	
+	\textbf{Cross-Component \& Cross-Incident Correlation}
+	
+	We perform correlation of findings across AD, endpoints, and web layers to identify compound attack paths (for example, web application vulnerability → RCE → domain pivot via harvested credentials). We map TTPs to MITRE ATT\&CK and use threat intelligence to assess whether a finding matches known ransomware families or campaign indicators. Cross-incident correlation includes evaluating potential cross-border impact (e.g., data exfiltration to foreign IPs) and flagging issues of regulatory significance (GDPR/NIS2).
+	
+	Impact Assessment — Confidentiality, Integrity, Availability \& Safety
+	For each successful PoC or validated finding we assess impact across four dimensions and score relative business impact for an SME energy provider:
+	\begin{itemize}
+		\item Confidentiality (Data exposure): Personnel/customer data, contractual records, billing data. High — data breaches trigger GDPR obligations and possible fines.
+		\item Integrity (Data manipulation): Tampering with billing, configuration, or energy distribution records. High — leads to financial and operational damage.
+		\item Availability (Service disruption): Ransomware or destructive actions causing outages. High for energy sector (critical services).
+		\item Safety/Critical Operations: Although OT is excluded from scope, IT compromise can indirectly affect service continuity, communication, or billing systems that support operations. Medium–High depending on dependency mapping.
+	\end{itemize}
+	
+	We quantify impact using CVSS and a contextual business-impact rubric to prioritise remediation (Critical/High/Medium/Low).
+	
+	\textbf{Evidence Collection \& Forensic Controls}
+	All PoCs and exploitation attempts include:
+	\begin{itemize}
+		\item Secure logging of commands and timestamps.
+		\item Collection of logs, screenshots, packet captures, and memory images only where authorised and safely obtained.
+		\item Clear chain-of-custody and evidence handling compliant with ISO/IEC 27037/27041.
+		\item Immediate rollback/containment after a PoC that changes state.
+	\end{itemize}
+\end{enumerate}
+
+
+
+
+
+\textbf{Remediation Priorities \& Example Mitigations}
+
+Findings will be triaged and remediations prioritised as follows:
+
+\begin{itemize}
+	\item Immediate / Critical (Remediate within 24--72 hours):
+	
+	\begin{itemize}
+		
+		\item
+		Domain controller exposure, credential theft, remote code execution
+		on internet-facing systems.
+		\item Mitigations: Isolate affected hosts; rotate all credentials
+		and keys; deploy emergency patches; enforce MFA for privileged
+		accounts; increase monitoring for C2 indicators.
+	\end{itemize}
+	\item High (Remediate within 1--2 weeks):
+	
+	\begin{itemize}
+		\item Privilege escalation vectors, exposed service accounts, SQLi in
+		authenticated endpoints.
+		\item Mitigations: Harden AD controls (restrict replication,
+		apply tiered admin model), fix vulnerable queries, apply input
+		sanitisation, validate service account permissions.
+	\end{itemize}
+	\item Medium (Remediate within 1 month):
+	
+	\begin{itemize}
+		
+		\item Weak session management, CSRF issues, misconfiguration of storage.
+		\item Mitigations: Session management improvements, CSP, secure
+		storage ACLs.
+	\end{itemize}
+	
+	\item Low (Remediate in standard patch cycle):
+	
+	\begin{itemize}
+		
+		\item Informational issues and minor misconfigurations.
+	\end{itemize}
+\end{itemize}
+
+Each remediation will be accompanied by implementation guidance
+(configuration examples, registry keys to set, recommended EDR/SIEM
+signatures) and suggested validation tests.
+
+
+\textbf{Containment \& Post-Exploitation Response Recommendations}
+
+If a real compromise is discovered (during testing or as a result of an
+active incident), we advise immediate actions consistent with ISO/IEC
+27035 and ENISA CSIRT practices:
+
+\begin{enumerate}
+	
+	
+	\item Containment: Isolate compromised endpoints, block C2
+	domains/IPs, restrict network segments.
+	\item Credentials: Invalidate affected accounts and force password
+	resets and token revocations.
+	\item Evidence Preservation: Capture forensic images of impacted
+	systems for legal/forensic purposes.
+	\item Recovery: Restore from known-good backups; validate integrity
+	before reinstatement.
+	\item Notification: Advise ENISA and beneficiary on GDPR/NIS2
+	notification obligations where personal data or essential service
+	disruption is implicated.
+	\item Improvements: Rapid deployment of compensating controls (MFA,
+	EDR tuning, network segmentation) and schedule patching, retesting,
+	and staff awareness sessions.
+\end{enumerate}
+
+
+\textbf{Deliverables Related to Exploitation \& Impact}
+
+\begin{itemize}
+	
+	\item Exploit logbook: Chronological, timestamped record of all
+	active tests with PoC artefacts and rollback confirmation.
+	\item Impact matrix: Per-finding mapping to CIA (confidentiality,
+	integrity, availability), CVSS score, exploitability, and recommended
+	remediation timeline.
+	\item Remediation playbook: Tactical and strategic measures (short,
+	medium, long term) aligned to ISO/IEC 27002 controls and ENISA
+	recommendations.
+	\item Follow-up validation plan: Re-test schedule to verify
+	remediation effectiveness (can be provided as a separate engagement).
+\end{itemize}
+
+
+
+
+\subsubsection*{Stage 5: Coordination of Testing Activities}
+
+\begin{itemize}
+	
+	\item
+	Daily progress coordination with ENISA-appointed liaison.
+	\item
+	Strict adherence to escalation policy in case of critical findings.
+	\item
+	Logging and secure handling of all test artefacts as per
+	ISO/IEC 27035-3 (Communication in Incident Investigation).
+\end{itemize}
+
+
+\subsubsection*{Stage 6: Results Analysis}
+
+\begin{itemize}
+	
+	\item
+	Root cause mapping (misconfigurations, patching gaps, weak policies).
+	\item
+	Cross-correlation of network and application-layer weaknesses.
+	\item
+	Risk rating based on \textbf{CVSS v3.1}, aligned with ENISA Threat Taxonomy.
+\end{itemize}
+
+
+\subsubsection*{Stage 7: Reporting \& Presentation}
+
+\begin{itemize}
+	
+	\item Presentation summary: High-level risks and recommended
+	mitigations for beneficiary management.
+	\item Technical report: Detailed vulnerabilities, reproduction
+	steps, exploitation evidence, and prioritised remediation roadmap.
+	\item Mapping of findings to ISO/IEC 27002 controls and ENISA Cybersecurity Guidelines for SMEs.
+\end{itemize}
+
+
+\textbf {Reporting \& Deliverables}
+
+\begin{itemize}
+	\item Executive Presentation (management-focused): Key findings, risks, and prioritised recommendations.
+	\item Technical Report (detailed):
+	
+	\begin{itemize}
+		
+		\item Enumeration results and network/application diagrams.
+		\item Step-by-step exploitation evidence.
+		\item CVSS-based risk ratings.
+		\item Mitigation and remediation recommendations.
+	\end{itemize}
+	\item Optional Debriefing Workshop: Knowledge transfer session for beneficiary IT teams.
+\end{itemize}
+
+
+\textbf{Service Classification \& Capacity}
+
+\begin{itemize}
+	
+	\item Based on scope and effort, this exercise is classified as a medium-scale penetration test.
+	\item Delivery capacity: Our team can execute up to three parallel engagements of comparable size while sustaining the Incident Response Retainer (Scenario 1) services, due to our modular team structure.
+\end{itemize}
+
+
+
+
+\textbf{Effort Estimation \& Resource Allocation}
+
+\vspace*{1em}
+
+\begin{tabular}{p{3cm}p{1cm}p{1cm}p{2cm}}
+	
+	
+	\textbf{Senior Penetration Tester} & 15 & 25\% & On-site \tabularnewline
+	\textbf{Junior Penetration Tester} & 15 & 25\% & On-site \tabularnewline
+	\textbf{Senior Penetration Tester} & 15 & 25\% & Remote \tabularnewline
+\textbf{Junior Penetration Tester} & 15 & 25\% & Remote \tabularnewline
+	
+\end{tabular}
+
+\begin{itemize}
+	
+	\item
+	\textbf{Total Effort:} 25 Person-Days (≥40\% allocated to Senior
+	Experts as required).
+	\item
+	\textbf{On-Site Period:} 10 working days, with additional remote
+	analysis/reporting post-engagement.
+\end{itemize}
+
+
+
+\textbf{Compliance \& Standards	Alignment}
+
+Our penetration testing services are delivered in accordance with:
+
+\begin{itemize}
+	
+	\item ENISA Good Practice Guide on Penetration Testing.
+	\item NIST SP 800-115 (Information Security Testing \& Assessment).
+	\item OWASP Web Security Testing Guide.
+	\item ISO/IEC 27002:2022 (Security Controls Validation).
+	\item ISO/IEC 27035-3 (Incident Communication \& Coordination).
+\end{itemize}
+
+
+
+\section{Scenario 3 -- Ex-Ante Service Support (Operational-Type Exercise Execution)}
+
+
+\subsubsection*{Technical Description and Methodology}
+
+
+The proposed methodology for the hybrid operational exercise will be
+fully aligned with:
+
+\begin{itemize}
+	
+	\item ENISA CSIRT Framework \& ENISA Exercise Methodology --
+	ensuring structured planning, conduct, and evaluation of cyber
+	exercises.
+	\item ISO/IEC 22398:2013 (Societal Security --- Guidelines for
+	Exercises) -- applied to guarantee a systematic design, conduct, and
+	evaluation process.
+	\item ISO/IEC 27035-1:2016 (Information Security Incident
+	Management) -- used for post-exercise evaluation to reinforce
+	preparedness and lessons learned.
+	\item NIST SP 800-84 (Guide to Test, Training, and Exercise
+	Programs) -- guiding inject design, scenario realism, and evaluation
+	metrics.
+\end{itemize}
+
+This ensures consistency with ENISA's standardised exercise lifecycle:
+Preparation → Execution → Improvement.
+
+
+\subsubsection*{Phases of Exercise Delivery}
+
+
+\subsubsection*{1. Preparation Phase}
+
+We will extend, adapt, and operationalise the exercise kits provided by
+ENISA. Key activities:
+
+\begin{itemize}
+	\item
+	\textbf{Customisation of Kits}:
+	
+	\begin{itemize}
+		
+		\item
+		Translate and contextualise \textasciitilde100 injects into the
+		local language of the beneficiary.
+		\item
+		Tailor content to energy sector-specific threats and align with NIS2
+		essential entity obligations.
+		\item
+		Modify tabletop materials (surveys, polls, role descriptions) for
+		senior management participants, ensuring sector-appropriate
+		terminology.
+	\end{itemize}
+	\item
+	\textbf{Scenario Relevance Enhancement}:
+	
+	\begin{itemize}
+		
+		\item
+		Adapt ransomware storyline to reflect common TTPs against energy
+		providers (e.g., targeting billing IT systems or administrative
+		portals while OT remains unaffected).
+		\item
+		Include regulatory triggers (GDPR breach notification and NIS2
+		operator obligations).
+	\end{itemize}
+	\item
+	\textbf{Technical \& Logistical Setup}:
+	
+	\begin{itemize}
+		
+		\item
+		Configure and test online exercise platform (supporting 100
+		simultaneous participants, inject distribution, polling, and
+		chat/Q\&A).
+		\item
+		Establish comms plan with ENISA and the beneficiary (briefing
+		material, agendas, onboarding communications).
+		\item
+		Prepare tabletop room materials at HQ (inject presentation decks,
+		polling software integration, observer/umpire notes).
+	\end{itemize}
+	\item 
+	\textbf{Participant Preparation}:
+	
+	\begin{itemize}
+		
+		\item
+		Deliver short pre-exercise webinars for staff (online participants)
+		and management (tabletop) to clarify objectives and rules of
+		engagement.
+		\item
+		Provide ENISA-approved briefing packs (exercise overview, expected
+		benefits, and participation guidelines).
+	\end{itemize}
+\end{itemize}
+
+Deliverable: \textbf{Exercise Plan \& Logistics Briefing} (covering
+objectives, roles, communication channels, inject timing, evaluation
+criteria).
+
+
+\subsubsection*{2. Execution Phase (One-Day Hybrid Exercise)}
+
+
+The exercise will be executed in two streams, synchronised on a common
+storyline:
+
+\begin{itemize}
+	\item
+	{Online Exercise (100 participants, distributed sites):}
+	
+	\begin{itemize}
+		
+		\item
+		Progressive distribution of \textasciitilde100 injects through the
+		exercise platform (emails, media reports, simulated regulator
+		requests).
+		\item
+		Injects tailored to operational staff: IT admins, security analysts,
+		communications, legal, HR.
+		\item
+		Platform features used: real-time polling, chat for cross-team
+		coordination, structured decision capture.
+	\end{itemize}
+	\item
+	\textbf{Tabletop Exercise (20 senior executives on-site):}
+	
+	\begin{itemize}
+		
+		\item
+		Facilitated discussions with structured decision-making injects
+		focused on strategic decision points: incident escalation
+		thresholds, NIS2/GDPR notification timing, crisis communications,
+		resource allocation.
+		\item
+		Moderators stimulate executive reflection on governance, business
+		continuity, and regulatory coordination.
+	\end{itemize}
+	\item
+	\textbf{Integration of Streams:}
+	
+	\begin{itemize}
+		
+		\item
+		Key events and decisions in tabletop are mirrored in the online
+		storyline (e.g., management instructs IT staff to disconnect
+		systems, regulators issue requests for information).
+		\item
+		Umpires ensure time synchronisation between online participants and
+		tabletop decision-making.
+	\end{itemize}
+\end{itemize}
+
+Deliverable: \textbf{Live Facilitation \& Incident Umpiring Logbook}
+(capturing decisions, responses, communication bottlenecks, escalation
+paths).
+
+
+\subsubsection*{3. Improvement Phase}
+
+Following exercise completion, we will perform a structured
+lessons-learned cycle based on ISO/IEC 27035-1 and NIST SP 800-84:
+
+\begin{itemize}
+	\item
+	\textbf{Data Collection:}
+	
+	\begin{itemize}
+		
+		\item
+		Analyse online inject response data, polling results, chat logs, and
+		participant decision trails.
+		\item
+		Capture tabletop discussion outcomes and management-level
+		decision-making rationales.
+		\item
+		Observer notes from ENISA, beneficiary leads, and contractor
+		umpires.
+	\end{itemize}
+	\item
+	\textbf{Debriefings:}
+	
+	\begin{itemize}
+		
+		\item
+		Conduct immediate ``hot-wash'' debriefings with online participants
+		and tabletop executives.
+		\item
+		Host a structured After-Action Debrief workshop (with ENISA and
+		beneficiary stakeholders).
+	\end{itemize}
+	\item
+	\textbf{Analysis \& Reporting:}
+	
+	\begin{itemize}
+		
+		\item
+		Assess exercise outcomes against \textbf{ENISA CSIRT maturity
+			dimensions} (coordination, communication, situational awareness,
+		technical response capability).
+		\item
+		Identify gaps in processes: incident escalation, cross-team
+		coordination, legal/regulatory awareness, and communication
+		channels.
+		\item
+		Map findings to NIS2 compliance requirements and ENISA guidance on
+		energy-sector incident response.
+	\end{itemize}
+\end{itemize}
+
+Deliverable: \textbf{After-Action Report/Review (AfAR)} -- including:
+
+\begin{itemize}
+	
+	\item
+	Executive summary of key findings.
+	\item
+	Detailed assessment per objective.
+	\item
+	Recommendations for process improvements.
+	\item
+	Suggestions to refine ENISA's generic exercise kits for future use.
+\end{itemize}
+
+
+\subsubsection*{Service Size Classification} 
+
+Based on ENISA's scoping criteria:
+
+\begin{itemize}
+	\item
+	\textbf{Service Size: Medium.}
+	
+	\begin{itemize}
+		
+		\item
+		Justification: 120 participants (100 online, 20 onsite), a full-day
+		hybrid setup, and the need for customisation/translation of
+		\textasciitilde100 injects.
+		\item
+		Larger than a small-scale single-stream tabletop but not equivalent
+		to a cross-border multi-day large-scale EU cyber exercise.
+	\end{itemize}
+\end{itemize}
+
+
+\subsubsection*{Capacity for Parallel Delivery}
+
+Our proposed team structure and resource pool allows us to:
+
+\begin{itemize}
+	
+	\item Deliver 1 hybrid exercise of similar size in parallel while simultaneously maintaining the Scenario 1 IR Retainer service.
+	\item This is possible by leveraging a dedicated exercise facilitation team
+	separate from the incident response retainers.
+\end{itemize}
+
+
+\subsubsection*{Expert Profile Workload \& Allocation} 
+
+\textbf{Estimated 18 Person-Days:}
+
+\begin{itemize}
+	\item
+	\textbf{Preparation Phase (8 days):}
+	
+	\begin{itemize}
+		
+		\item
+		1 Senior Experts (exercise design, localisation, platform setup) --
+		4 PD.
+		\item
+		1 Junior Expert (translation, logistical setup) -- 4 PD.
+	\end{itemize}
+	\item
+	\textbf{Execution Phase (1 day):}
+	
+	\begin{itemize}
+		
+		\item
+		1 Senior Experts (on-site facilitation, tabletop moderation) -- 1
+		PD.
+		\item
+		1 Junior Experts (online platform moderation, technical inject
+		delivery) -- 1 PD.
+	\end{itemize}
+	\item
+	
+	\textbf{Improvement Phase (8 days):}
+	
+	\begin{itemize}
+		
+		\item
+		1 Senior Experts (analysis, AfAR drafting, debrief facilitation) --
+		4 PD.
+		\item
+		1 Junior Expert (data collation, drafting support) -- 4 PD.
+	\end{itemize}
+\end{itemize}
+
+\textbf{Expert Split:}
+
+\begin{itemize}
+	
+	\item
+	\textbf{Senior Experts:} 8 Person-Days (50\%).
+	\item
+	\textbf{Junior Experts:} 8 Person-Days (50\%).
+	\item
+	Meets requirement: ≥40\% Senior Experts.
+\end{itemize}
+
+\textbf{Intra-/Extra-Muros Distribution:}
+
+\begin{itemize}
+	
+	\item
+	2 Person-Days on-site (exercise delivery, management facilitation).
+	\item
+	16 Person-Days remote (inject preparation, online exercise management,
+	AfAR drafting).
+\end{itemize}
+
+\textbf{Work Allocation Ratio:}
+
+\begin{itemize}
+	
+	\item
+	\textasciitilde13 PD (72\%) = service implementation (kit adaptation,
+	inject delivery, exercise execution).
+	\item
+	\textasciitilde5 PD (28\%) = project management, reporting,
+	debriefing.
+	\item
+	Meets requirement: ≥70\% to service implementation.
+\end{itemize}
+
+\hypertarget{deliverables}{%
+	\subsubsection{Deliverables}\label{deliverables}}
+
+\begin{enumerate}
+	\def\labelenumi{\arabic{enumi}.}
+	\item
+	\textbf{Exercise Plan \& Logistics Briefing} (preparation phase).
+	\item
+	\textbf{Facilitation \& Incident Logbook} (execution phase).
+	\item
+	\textbf{After-Action Report/Review (AfAR)} including:
+	
+	\begin{itemize}
+		
+		\item
+		Executive-level summary of findings.
+		\item
+		Technical/organisational improvement recommendations.
+		\item
+		Maturity gap assessment mapped to ENISA CSIRT Framework and ISO/IEC
+		27035.
+	\end{itemize}
+\end{enumerate}

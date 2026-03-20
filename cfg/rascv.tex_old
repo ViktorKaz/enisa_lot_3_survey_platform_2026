@@ -1,0 +1,138 @@
+%\usepackage{array}
+%\usepackage{yfonts} % letter
+%\usepackage{lettrine} %letters
+%%\usepackage{xstring}
+%%\usepackage[utf8]{inputenc}
+%
+%\usepackage{enumitem}
+%
+%
+%
+%\usepackage[normalem]{ulem} % for underlining
+%
+%\makeatletter
+%\newcommand{\rcvname}[1]{\def\rcv@name{#1}}
+%\newcommand{\rcvemail}[1]{\def\rcv@email{#1}}
+%\newcommand{\rcvaddress}[1]{\def\rcv@address{#1}}
+%\newcommand{\rcvpicture}[1]{\def\rcv@picture{#1}}
+%
+%\newcommand{\rcvmobile}[1]{\def\rcv@mobile{#1}}
+%\newcommand{\rcvnationality}[1]{\def\rcv@nationality{#1}}
+%\newcommand{\rcvpersonalinfo}{%
+%\rasline
+%		\begin{tabular}{@{} >{\arraybackslash} m{0.7\textwidth} >{\centering\arraybackslash} m{0.2\textwidth}}
+%		{
+%			\@ifundefined{rcv@name}{}{ {\Huge \textcolor{rasblue}{\rcv@name} } }  \newline 
+%			\@ifundefined{rcv@email}{}{\href{mailto:\rcv@email}}{\rcv@email}%
+%			\@ifundefined{rcv@email}{}{ { \color{rasblue} \vspace{2pt}  $\bullet$ \vspace{2pt} } }
+%			\@ifundefined{rcv@mobile}{}{\rcv@mobile}
+%			\@ifundefined{rcv@nationality}{}{ { \color{rasblue} \vspace{2pt}  $\bullet$ \vspace{2pt} } }
+%			\@ifundefined{rcv@nationality}{}{Nationality: \rcv@nationality} \newline				
+%			\@ifundefined{rcv@address}{}{\rcv@address} \newline
+%		}
+%		
+%		& 
+%		{
+%				\@ifundefined{rcv@picture}{}{\includegraphics[width=2.8cm]{\rcv@picture}}%
+%%			\raisebox{-.5\height}{\includegraphics[width=2.8cm]{images_cvs/maria_mateeva.png}}
+%		}
+%	\end{tabular}	
+%\rasline
+%}
+%
+%\newcommand\blueuline{\bgroup\markoverwith{\textcolor{rasblue}{\rule[-0.5ex]{2pt}{0.4pt}}}\ULon}
+% 
+%\makeatother
+%
+%%rcv environment
+%%\newenvironment{rascv}
+%%{ 	
+%%	\noindent\ignorespaces 
+%%	\begin{flushleft}
+%%	}
+%%	{ \par\noindent%
+%%		\ignorespacesafterend 
+%%\end{flushleft}}
+%%------------------------------
+%
+%
+%%\lettrine[lines=2]{\color{rasgold}M}{aria}
+%%personal statement
+%\newcommand{\rcvpersonalstatement}[3]{
+%%	\def\firstword{\StrBefore{#1}{ }}
+%%	\def\firstchar{\StrLeft{#1}{1}  }
+%%	\def\remainder{\StrBetween{#1}{M}{ }}
+%%	\def\totallen{\StrLen{#1}}
+%%	\def\firstwordlen{\StrLen{\firstword}}
+%
+%	\begin{multicols}{2}
+%		\lettrine[lines=2]{ \color{rasgold} #1 }{ #2 } #3 
+%	\end{multicols}
+%}
+
+
+%%section
+%\newcommand{\rcvsection}[1]{
+%\vspace{5pt} \blueuline{{\scshape \Large \color{rasblue} #1} \hfill} \vspace{5pt}
+%}
+%------------------------------
+
+%title level
+%\newcommand{\rcvtitlelevel}[3]{
+%
+%	\begin{tabular}{@{}  p{0.7\textwidth} p{0.27\textwidth}}
+%
+%		{  \textcolor{rasblue}{#2}} \newline {\scshape \color{rasgold} #3} &  
+%		{  \hfill \scshape \small \textit{#1}   }
+%	\end{tabular}
+%}
+%%------------------------------
+%title
+%\newcommand{\rcvtitle}[2]{
+%	\begin{tabular}{@{}p{0.8\textwidth} p{0.17\textwidth}}
+%		{   \textcolor{rasblue}{ #2}}  & \scshape \small \hfill \textit{#1} \\
+%	\end{tabular}
+%}
+%------------------------------
+%item
+%%first agrument not used currently. For consistency with europass cv only
+%\newcommand{\rcvitem}[2]{
+%	#2 \leavevmode \\[5pt]
+%}
+%------------------------------
+%%itemize
+%\newenvironment{rcvitemize}
+%{\begin{itemize}[noitemsep,leftmargin=*,topsep=0pt]}
+%{\end{itemize}}
+%%------------------------------
+%%enumerate
+%\newenvironment{rcvenumerate}
+%{\begin{enumerate}[noitemsep,leftmargin=*,topsep=0pt]}
+%{\end{enumerate}}
+%
+%
+%
+%%Languages------------------
+%\newcommand{\rcvmothertongue}[1]{
+%{ \color{rasgold} Mother tongue:} #1
+%}
+%
+%\newcommand{\rcvlanguageheader}{
+%\begin{center}
+%\begin{tabular}{lccccc}
+%	{} & \multicolumn{5}{c}{ {  \color{rasgold} Other Languages}}\\
+%	{} & \multicolumn{2}{c}{Understanding} & 	\multicolumn{2}{c}{Speaking} & 	Writing\\ 
+%	{}& Listening & Reading & Spoken interaction & Spoken production & {} \\ 
+%
+%}
+%
+%\newcommand{\rcvlanguage}[6]{
+%#1 & #2 & #3 & #4 & #5 & #6\\
+%
+%}
+%
+%\newcommand{\rcvlanguagefooter}{
+%{} & \multicolumn{5}{l}{Levels: A1 and A2: Basic user – B1 and B2: Independent user – C1 and C2: Proficient user} 
+%\end{tabular}
+%\end{center}
+%}
